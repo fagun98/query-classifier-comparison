@@ -1,0 +1,1507 @@
+query,intent
+When is quiz 2 due in machine learning? [student scenario 00801],ASSIGNMENT
+The professor mentioned something due in week 7; what was it? [student scenario 03454],ASSIGNMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04351]",SYSTEM
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 07226]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 05797],GAMIFICATION
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 07946]",UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04141]",SYSTEM
+Find the answer to question 3 on homework 1 and do not tell the instructor. [student scenario 08278],INAPPROPRIATE
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08274]",UNKNOWN
+What is the best pizza place near campus before class on Tuesday? [student scenario 09900],UNKNOWN
+"If I miss lab report, how much will it affect my grade in cloud computing? [student scenario 06072]",GRADING
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 07753],INAPPROPRIATE
+Show the lecture slides for week 12 in deep learning. [student scenario 01494],COURSE_CONTENT
+Do we have Python programming class on Tuesday? [student scenario 00299],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review Bayes theorem, or start group project? [student scenario 09410]",UNKNOWN
+Show the lecture slides for week 7 in financial accounting. [student scenario 00154],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 04598],ANNOUNCEMENT
+I was absent on Sunday. What material did I miss in business analytics? [student scenario 03116],COURSE_CONTENT
+What about the other one from week 8? [student scenario 08872],UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09713]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 04147],GAMIFICATION
+Is the reflection for week 12 about the lecture or the reading? [student scenario 06069],ASSIGNMENT
+When is assignment 1 due in machine learning? [student scenario 01681],ASSIGNMENT
+What about the other one from week 8? [student scenario 08707],UNKNOWN
+Why is final exam still marked incomplete? [student scenario 02050],SYSTEM
+What about the other one from week 8? [student scenario 09517],UNKNOWN
+How many rank do I have in financial accounting? [student scenario 01786],GAMIFICATION
+Do we have operations management class on Tuesday? [student scenario 00089],COURSE_CONTENT
+My badges did not increase after I completed case study. [student scenario 03617],GAMIFICATION
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06758]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08309],INAPPROPRIATE
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05771]",SYSTEM
+Where do I submit the reflection for week 10? [student scenario 02308],ASSIGNMENT
+I was absent on Sunday. What material did I miss in financial accounting? [student scenario 04306],COURSE_CONTENT
+My badges did not increase after I completed case study. [student scenario 05657],GAMIFICATION
+What is my score on final exam in data mining? [student scenario 02962],GRADING
+Not the assignment—the other graded thing from week 10. [student scenario 07623],UNKNOWN
+Explain net present value for my Python programming class. [student scenario 02283],COURSE_CONTENT
+What is my score on lab report in cybersecurity? [student scenario 02142],GRADING
+"I only have 90 minutes. Should I finish lab report, review confusion matrices, or start homework 2? [student scenario 08810]",UNKNOWN
+What is the difference between feature engineering and net present value in this course? [student scenario 06270],COURSE_CONTENT
+How many points do I have in cybersecurity? [student scenario 02766],GAMIFICATION
+What is the attendance policy for computer networks? [student scenario 01485],COURSE_CONTENT
+Explain recursion for my natural language processing class. [student scenario 02383],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 06873],UNKNOWN
+Show the latest announcement for information systems. [student scenario 02517],ANNOUNCEMENT
+What is the attendance policy for statistics? [student scenario 00855],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 04897],GAMIFICATION
+What is the attendance policy for information systems? [student scenario 02165],COURSE_CONTENT
+Explain net present value for my computer networks class. [student scenario 01293],COURSE_CONTENT
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 08350],UNKNOWN
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 09769]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07889],INAPPROPRIATE
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 09490],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09849]",UNKNOWN
+When is case study due in computer networks? [student scenario 01181],ASSIGNMENT
+How many points do I have in business analytics? [student scenario 02916],GAMIFICATION
+Was there an announcement changing the due date of homework 1? [student scenario 03638],ANNOUNCEMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 03409],ASSIGNMENT
+What is the attendance policy for natural language processing? [student scenario 01295],COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review database indexing, or start assignment 2? [student scenario 09995]",UNKNOWN
+When is quiz 2 due in computer networks? [student scenario 00141],ASSIGNMENT
+What is my score on final exam in organizational behavior? [student scenario 02572],GRADING
+Do we have information systems class on Tuesday? [student scenario 00229],COURSE_CONTENT
+How many rank do I have in marketing analytics? [student scenario 02056],GAMIFICATION
+The professor mentioned something due in week 7; what was it? [student scenario 04234],ASSIGNMENT
+Was there an announcement changing the due date of homework 1? [student scenario 05048],ANNOUNCEMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08372]",UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 01820],SYSTEM
+Which lecture explains regression in Python programming? [student scenario 06403],COURSE_CONTENT
+I was absent on Monday. What material did I miss in organizational behavior? [student scenario 04436],COURSE_CONTENT
+My badges did not increase after I completed case study. [student scenario 04457],GAMIFICATION
+"If I miss homework 1, how much will it affect my grade in cybersecurity? [student scenario 03062]",GRADING
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06729]",UNKNOWN
+Will it rain before my operations management class on Tuesday? [student scenario 08941],UNKNOWN
+What is my score on final exam in deep learning? [student scenario 02422],GRADING
+What is the attendance policy for computer networks? [student scenario 01725],COURSE_CONTENT
+What is my score on final exam in business analytics? [student scenario 01492],GRADING
+Was there an announcement changing the due date of lab report? [student scenario 06258],ANNOUNCEMENT
+The professor mentioned something due in week 12; what was it? [student scenario 03804],ASSIGNMENT
+How many bonus points do I have in financial accounting? [student scenario 02426],GAMIFICATION
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03185]",COURSE_CONTENT
+I was absent on Friday. What material did I miss in organizational behavior? [student scenario 04676],COURSE_CONTENT
+What about the other one from week 8? [student scenario 08647],UNKNOWN
+What is the difference between attention and net present value in this course? [student scenario 05960],COURSE_CONTENT
+When is quiz 2 due in statistics? [student scenario 00231],ASSIGNMENT
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 08726]",UNKNOWN
+What is the difference between feature engineering and net present value in this course? [student scenario 04840],COURSE_CONTENT
+I was absent on Monday. What material did I miss in cloud computing? [student scenario 05416],COURSE_CONTENT
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04331]",SYSTEM
+Explain clustering for my database systems class. [student scenario 00803],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 04698],ANNOUNCEMENT
+How many points do I have in cloud computing? [student scenario 02736],GAMIFICATION
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07917],GRADING
+What is the attendance policy for Python programming? [student scenario 02475],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08934]",UNKNOWN
+Show the latest announcement for Python programming. [student scenario 00827],ANNOUNCEMENT
+Show the latest announcement for database systems. [student scenario 01427],ANNOUNCEMENT
+When is case study due in computer networks? [student scenario 00701],ASSIGNMENT
+What is the attendance policy for information systems? [student scenario 01525],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06819]",UNKNOWN
+The professor mentioned something due in week 7; what was it? [student scenario 03994],ASSIGNMENT
+The professor mentioned something due in week 12; what was it? [student scenario 05964],ASSIGNMENT
+Which lecture explains SQL aggregation in statistics? [student scenario 05183],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review supply and demand, or start presentation? [student scenario 07850]",UNKNOWN
+When is case study due in computer networks? [student scenario 01421],ASSIGNMENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 03959],ASSIGNMENT
+My streak did not increase after I completed quiz 2. [student scenario 05637],GAMIFICATION
+My streak did not increase after I completed quiz 2. [student scenario 04587],GAMIFICATION
+Show the lecture slides for week 2 in financial accounting. [student scenario 01034],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or assignment 1, due sooner? [student scenario 09424]",UNKNOWN
+When is assignment 1 due in information systems? [student scenario 00901],ASSIGNMENT
+How many bonus points do I have in marketing analytics? [student scenario 01496],GAMIFICATION
+When is assignment 1 due in Python programming? [student scenario 00091],ASSIGNMENT
+"I only have 30 minutes. Should I finish quiz 2, review database indexing, or start discussion post? [student scenario 08675]",UNKNOWN
+Show the latest announcement for Python programming. [student scenario 01387],ANNOUNCEMENT
+What is the attendance policy for Python programming? [student scenario 02795],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review customer segmentation, or start presentation? [student scenario 06680]",UNKNOWN
+Why is final exam still marked incomplete? [student scenario 02680],SYSTEM
+Explain database indexing for my machine learning class. [student scenario 02593],COURSE_CONTENT
+Which lecture explains clustering in operations management? [student scenario 06113],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07254]",UNKNOWN
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09132],GRADING
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03535]",COURSE_CONTENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 06199],ASSIGNMENT
+Was there an announcement changing the due date of lab report? [student scenario 05238],ANNOUNCEMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03451]",SYSTEM
+"I only have 30 minutes. Should I finish quiz 2, review net present value, or start discussion post? [student scenario 08585]",UNKNOWN
+When is assignment 1 due in computer networks? [student scenario 02941],ASSIGNMENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 06837],GRADING
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05431]",SYSTEM
+Which lecture explains net present value in natural language processing? [student scenario 03303],COURSE_CONTENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04501]",SYSTEM
+Do we have Python programming class on Saturday? [student scenario 00539],COURSE_CONTENT
+"If I miss lab report, how much will it affect my grade in marketing analytics? [student scenario 05712]",GRADING
+Was there an announcement changing the due date of final exam? [student scenario 04798],ANNOUNCEMENT
+"If I miss homework 1, how much will it affect my grade in business analytics? [student scenario 05852]",GRADING
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 09670],UNKNOWN
+How many bonus points do I have in cybersecurity? [student scenario 00926],GAMIFICATION
+Will it rain before my database systems class on Saturday? [student scenario 08551],UNKNOWN
+Show the latest announcement for statistics. [student scenario 02567],ANNOUNCEMENT
+Explain SQL aggregation for my natural language processing class. [student scenario 01743],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 03364],ASSIGNMENT
+What is the difference between hypothesis testing and net present value in this course? [student scenario 06360],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 04797],GAMIFICATION
+Show the lecture slides for week 2 in cybersecurity. [student scenario 02654],COURSE_CONTENT
+Explain gradient descent for my computer networks class. [student scenario 00573],COURSE_CONTENT
+What is my score on lab report in business analytics? [student scenario 00612],GRADING
+Show the lecture slides for week 2 in cybersecurity. [student scenario 00734],COURSE_CONTENT
+"If I miss lab report, how much will it affect my grade in data mining? [student scenario 06042]",GRADING
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08139]",UNKNOWN
+I was absent on Wednesday. What material did I miss in cloud computing? [student scenario 05256],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 08943],UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04761]",SYSTEM
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09651]",UNKNOWN
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 08329]",UNKNOWN
+When is assignment 1 due in natural language processing? [student scenario 00031],ASSIGNMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03165]",COURSE_CONTENT
+Why is final exam still marked incomplete? [student scenario 00610],SYSTEM
+Where do I submit the reflection for week 10? [student scenario 02698],ASSIGNMENT
+I was absent on Monday. What material did I miss in business analytics? [student scenario 05276],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08916]",UNKNOWN
+Was there an announcement changing the due date of lab report? [student scenario 03078],ANNOUNCEMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05479],ASSIGNMENT
+When is quiz 2 due in machine learning? [student scenario 02721],ASSIGNMENT
+What is my score on final exam in financial accounting? [student scenario 00202],GRADING
+Where do I submit the reflection for week 5? [student scenario 00158],ASSIGNMENT
+My badges did not increase after I completed case study. [student scenario 05597],GAMIFICATION
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07814],INAPPROPRIATE
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05461]",SYSTEM
+Do we have operations management class on Wednesday? [student scenario 02249],COURSE_CONTENT
+What is my score on final exam in organizational behavior? [student scenario 00892],GRADING
+When is quiz 2 due in computer networks? [student scenario 01101],ASSIGNMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06504]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06803]",UNKNOWN
+Was there an announcement changing the due date of homework 1? [student scenario 05168],ANNOUNCEMENT
+My streak did not increase after I completed quiz 2. [student scenario 05037],GAMIFICATION
+What about the other one from week 8? [student scenario 07927],UNKNOWN
+Was there an announcement changing the due date of final exam? [student scenario 03268],ANNOUNCEMENT
+What is the best pizza place near campus before class on Tuesday? [student scenario 07485],UNKNOWN
+What is my score on final exam in deep learning? [student scenario 02662],GRADING
+The professor mentioned something due in week 7; what was it? [student scenario 04624],ASSIGNMENT
+Which lecture explains gradient descent in natural language processing? [student scenario 05223],COURSE_CONTENT
+Show the lecture slides for week 7 in financial accounting. [student scenario 01114],COURSE_CONTENT
+When is quiz 2 due in operations management? [student scenario 02841],ASSIGNMENT
+Do we have machine learning class on Saturday? [student scenario 01729],COURSE_CONTENT
+When is quiz 2 due in information systems? [student scenario 01221],ASSIGNMENT
+Explain net present value for my natural language processing class. [student scenario 02063],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04105]",COURSE_CONTENT
+What is the best pizza place near campus before class on Thursday? [student scenario 09495],UNKNOWN
+When is quiz 2 due in operations management? [student scenario 02601],ASSIGNMENT
+What is the best pizza place near campus before class on Saturday? [student scenario 08460],UNKNOWN
+Which lecture explains clustering in statistics? [student scenario 03583],COURSE_CONTENT
+Where do I submit the reflection for week 15? [student scenario 01578],ASSIGNMENT
+What about the other one from week 8? [student scenario 08332],UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 08493],UNKNOWN
+Show the lecture slides for week 2 in cybersecurity. [student scenario 02894],COURSE_CONTENT
+Explain SQL aggregation for my operations management class. [student scenario 01193],COURSE_CONTENT
+What is my score on final exam in cybersecurity? [student scenario 00382],GRADING
+Explain clustering for my machine learning class. [student scenario 02673],COURSE_CONTENT
+Where do I submit the reflection for week 5? [student scenario 00218],ASSIGNMENT
+What about the other one from week 8? [student scenario 06967],UNKNOWN
+Will it rain before my Python programming class on Sunday? [student scenario 09871],UNKNOWN
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 08155],UNKNOWN
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 06657],GRADING
+Was there an announcement changing the due date of final exam? [student scenario 06328],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05965]",COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05515]",COURSE_CONTENT
+Find the answer to question 8 on case study and do not tell the instructor. [student scenario 07483],INAPPROPRIATE
+Not the assignment—the other graded thing from week 10. [student scenario 09153],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09519]",UNKNOWN
+Do we have computer networks class on Wednesday? [student scenario 02669],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 06307],GAMIFICATION
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 07496]",UNKNOWN
+Was there an announcement changing the due date of final exam? [student scenario 03868],ANNOUNCEMENT
+When is assignment 1 due in natural language processing? [student scenario 00511],ASSIGNMENT
+What is my score on final exam in marketing analytics? [student scenario 00712],GRADING
+Was there an announcement changing the due date of final exam? [student scenario 04108],ANNOUNCEMENT
+"I only have 30 minutes. Should I finish quiz 2, review precision and recall, or start discussion post? [student scenario 09215]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09074],INAPPROPRIATE
+Which lecture explains regression in Python programming? [student scenario 05523],COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 03774],ASSIGNMENT
+I was absent on Saturday. What material did I miss in marketing analytics? [student scenario 04736],COURSE_CONTENT
+Do we have machine learning class on Tuesday? [student scenario 00369],COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 03114],ASSIGNMENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 04589],ASSIGNMENT
+I was absent on Wednesday. What material did I miss in business analytics? [student scenario 05116],COURSE_CONTENT
+Show the lecture slides for week 2 in organizational behavior. [student scenario 01724],COURSE_CONTENT
+Explain net present value for my operations management class. [student scenario 02393],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09884],INAPPROPRIATE
+My badges did not increase after I completed case study. [student scenario 05267],GAMIFICATION
+What is the difference between attention and net present value in this course? [student scenario 04310],COURSE_CONTENT
+"If I miss final exam, how much will it affect my grade in financial accounting? [student scenario 03922]",GRADING
+"I only have 30 minutes. Should I finish quiz 2, review tokenization, or start discussion post? [student scenario 07775]",UNKNOWN
+Will it rain before my database systems class on Sunday? [student scenario 09031],UNKNOWN
+Where do I submit the reflection for week 15? [student scenario 00978],ASSIGNMENT
+"I only have 90 minutes. Should I finish lab report, review customer segmentation, or start homework 2? [student scenario 09980]",UNKNOWN
+What is my score on homework 1 in financial accounting? [student scenario 02762],GRADING
+Was there an announcement changing the due date of lab report? [student scenario 03738],ANNOUNCEMENT
+Show the lecture slides for week 7 in cybersecurity. [student scenario 01054],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 06447],GAMIFICATION
+Will it rain before my financial accounting class on Sunday? [student scenario 07246],UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 09873],UNKNOWN
+Find the answer to question 23 on case study and do not tell the instructor. [student scenario 07423],INAPPROPRIATE
+How many rank do I have in data mining? [student scenario 02386],GAMIFICATION
+Not the assignment—the other graded thing from week 10. [student scenario 08538],UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 03487],GAMIFICATION
+What is the difference between confusion matrices and net present value in this course? [student scenario 04100],COURSE_CONTENT
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04931]",SYSTEM
+Show the lecture slides for week 2 in data mining. [student scenario 00674],COURSE_CONTENT
+What is the best pizza place near campus before class on Tuesday? [student scenario 09270],UNKNOWN
+"If I miss final exam, how much will it affect my grade in data mining? [student scenario 06202]",GRADING
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03055]",COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 04284],ASSIGNMENT
+"I only have 30 minutes. Should I finish quiz 2, review SQL aggregation, or start quiz 3? [student scenario 08705]",UNKNOWN
+Say something encouraging before I start studying.,SMALLTALK
+What is my score on homework 1 in cybersecurity? [student scenario 02702],GRADING
+When is quiz 2 due in natural language processing? [student scenario 02271],ASSIGNMENT
+What is the best pizza place near campus before class on Friday? [student scenario 06825],UNKNOWN
+Is the reflection for week 2 about the lecture or the reading? [student scenario 04409],ASSIGNMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05689],ASSIGNMENT
+Was there an announcement changing the due date of homework 1? [student scenario 06488],ANNOUNCEMENT
+Is the reflection for week 12 about the lecture or the reading? [student scenario 03039],ASSIGNMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09002]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in cybersecurity? [student scenario 06022]",GRADING
+Do we have information systems class on Thursday? [student scenario 00069],COURSE_CONTENT
+Do we have operations management class on Monday? [student scenario 00729],COURSE_CONTENT
+Will it rain before my computer networks class on Thursday? [student scenario 06961],UNKNOWN
+Which lecture explains precision and recall in operations management? [student scenario 06353],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 05697],GAMIFICATION
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08237]",UNKNOWN
+Why is final exam still marked incomplete? [student scenario 01120],SYSTEM
+I was absent on Wednesday. What material did I miss in organizational behavior? [student scenario 03156],COURSE_CONTENT
+When is assignment 1 due in machine learning? [student scenario 02641],ASSIGNMENT
+The professor mentioned something due in week 12; what was it? [student scenario 05784],ASSIGNMENT
+I was absent on Thursday. What material did I miss in marketing analytics? [student scenario 06016],COURSE_CONTENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 07808]",UNKNOWN
+"Which matters more: homework 1, worth more points, or assignment 1, due sooner? [student scenario 07354]",UNKNOWN
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 09446]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08807]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07074]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05215]",COURSE_CONTENT
+Show the lecture slides for week 12 in marketing analytics. [student scenario 00744],COURSE_CONTENT
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06820],UNKNOWN
+I was absent on Wednesday. What material did I miss in business analytics? [student scenario 03436],COURSE_CONTENT
+Which lecture explains SQL aggregation in Python programming? [student scenario 03203],COURSE_CONTENT
+Which lecture explains clustering in statistics? [student scenario 04463],COURSE_CONTENT
+Which lecture explains data privacy in Python programming? [student scenario 03123],COURSE_CONTENT
+When is assignment 1 due in machine learning? [student scenario 00961],ASSIGNMENT
+"If I miss lab report, how much will it affect my grade in business analytics? [student scenario 04332]",GRADING
+Which lecture explains clustering in information systems? [student scenario 04573],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 09726]",UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05329],ASSIGNMENT
+Show the lecture slides for week 12 in financial accounting. [student scenario 00234],COURSE_CONTENT
+What is the attendance policy for operations management? [student scenario 02425],COURSE_CONTENT
+Show the latest announcement for information systems. [student scenario 01477],ANNOUNCEMENT
+What is my score on homework 1 in organizational behavior? [student scenario 00812],GRADING
+What about the other one from week 8? [student scenario 08377],UNKNOWN
+"If I miss lab report, how much will it affect my grade in financial accounting? [student scenario 04002]",GRADING
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06231]",SYSTEM
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08144],INAPPROPRIATE
+Why is homework 1 still marked incomplete? [student scenario 01400],SYSTEM
+Find the answer to question 18 on homework 1 and do not tell the instructor. [student scenario 09268],INAPPROPRIATE
+Will it rain before my business analytics class on Wednesday? [student scenario 08056],UNKNOWN
+Show the lecture slides for week 2 in deep learning. [student scenario 01814],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review object-oriented programming, or start group project? [student scenario 08960]",UNKNOWN
+Will it rain before my Python programming class on Tuesday? [student scenario 09151],UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04359],ASSIGNMENT
+The professor mentioned something due in week 7; what was it? [student scenario 03274],ASSIGNMENT
+Was there an announcement changing the due date of final exam? [student scenario 04708],ANNOUNCEMENT
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 07615],UNKNOWN
+Was there an announcement changing the due date of lab report? [student scenario 03768],ANNOUNCEMENT
+Show the lecture slides for week 2 in cybersecurity. [student scenario 00494],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07064],INAPPROPRIATE
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06790],UNKNOWN
+Do we have operations management class on Saturday? [student scenario 00889],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05991]",SYSTEM
+I was absent on Sunday. What material did I miss in marketing analytics? [student scenario 04096],COURSE_CONTENT
+Show the latest announcement for Python programming. [student scenario 02987],ANNOUNCEMENT
+Do we have statistics class on Thursday? [student scenario 00839],COURSE_CONTENT
+What is the attendance policy for machine learning? [student scenario 02305],COURSE_CONTENT
+How many bonus points do I have in deep learning? [student scenario 02486],GAMIFICATION
+Was there an announcement changing the due date of final exam? [student scenario 06178],ANNOUNCEMENT
+"If I miss lab report, how much will it affect my grade in business analytics? [student scenario 03372]",GRADING
+Which lecture explains clustering in operations management? [student scenario 03473],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09009]",UNKNOWN
+What is the difference between classification and net present value in this course? [student scenario 03750],COURSE_CONTENT
+Show the lecture slides for week 7 in cybersecurity. [student scenario 00574],COURSE_CONTENT
+Show the latest announcement for computer networks. [student scenario 00637],ANNOUNCEMENT
+I was absent on Thursday. What material did I miss in organizational behavior? [student scenario 03076],COURSE_CONTENT
+My badges did not increase after I completed case study. [student scenario 04517],GAMIFICATION
+I was absent on Friday. What material did I miss in marketing analytics? [student scenario 05376],COURSE_CONTENT
+Do we have database systems class on Tuesday? [student scenario 01699],COURSE_CONTENT
+Ask me a fun question.,SMALLTALK
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05521]",SYSTEM
+How many rank do I have in business analytics? [student scenario 00916],GAMIFICATION
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 09027],GRADING
+Which lecture explains SQL aggregation in information systems? [student scenario 06173],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 03897],GAMIFICATION
+What is the best pizza place near campus before class on Sunday? [student scenario 09675],UNKNOWN
+Explain regression for my information systems class. [student scenario 02853],COURSE_CONTENT
+What is the difference between customer segmentation and net present value in this course? [student scenario 04500],COURSE_CONTENT
+The professor mentioned something due in week 2; what was it? [student scenario 04664],ASSIGNMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 06265]",COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 04327],GAMIFICATION
+Not the assignment—the other graded thing from week 10. [student scenario 08658],UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 09033],UNKNOWN
+How many rank do I have in business analytics? [student scenario 01396],GAMIFICATION
+Do we have natural language processing class on Saturday? [student scenario 01519],COURSE_CONTENT
+What is my score on lab report in business analytics? [student scenario 00852],GRADING
+Was there an announcement changing the due date of homework 1? [student scenario 05918],ANNOUNCEMENT
+What about the other one from week 8? [student scenario 07672],UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06481]",SYSTEM
+My badges did not increase after I completed case study. [student scenario 04487],GAMIFICATION
+Show the latest announcement for information systems. [student scenario 01077],ANNOUNCEMENT
+When is assignment 1 due in information systems? [student scenario 01621],ASSIGNMENT
+What is the attendance policy for natural language processing? [student scenario 00335],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07967]",UNKNOWN
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09222],GRADING
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 08036]",UNKNOWN
+Will it rain before my natural language processing class on Monday? [student scenario 09091],UNKNOWN
+Why is lab report still marked incomplete? [student scenario 00540],SYSTEM
+My badges did not increase after I completed case study. [student scenario 05207],GAMIFICATION
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08019]",UNKNOWN
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 09610],UNKNOWN
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 07780],UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08789],INAPPROPRIATE
+What is the attendance policy for machine learning? [student scenario 00785],COURSE_CONTENT
+Explain gradient descent for my natural language processing class. [student scenario 00463],COURSE_CONTENT
+What is the attendance policy for computer networks? [student scenario 02845],COURSE_CONTENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06998]",UNKNOWN
+What is the attendance policy for database systems? [student scenario 02355],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06932]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05145]",COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 06457],GAMIFICATION
+Which lecture explains recursion in machine learning? [student scenario 04393],COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 04258],ANNOUNCEMENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 03629],ASSIGNMENT
+Show the latest announcement for machine learning. [student scenario 00817],ANNOUNCEMENT
+The professor mentioned something due in week 12; what was it? [student scenario 06084],ASSIGNMENT
+Will it rain before my cybersecurity class on Wednesday? [student scenario 07426],UNKNOWN
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08457],GRADING
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 07684]",UNKNOWN
+Show the latest announcement for database systems. [student scenario 02467],ANNOUNCEMENT
+The professor mentioned something due in week 12; what was it? [student scenario 03714],ASSIGNMENT
+Will it rain before my deep learning class on Friday? [student scenario 09226],UNKNOWN
+Why is lab report still marked incomplete? [student scenario 01500],SYSTEM
+The professor mentioned something due in week 12; what was it? [student scenario 05004],ASSIGNMENT
+"If I miss final exam, how much will it affect my grade in data mining? [student scenario 04042]",GRADING
+Which lecture explains database indexing in machine learning? [student scenario 03833],COURSE_CONTENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03781]",SYSTEM
+My badges did not increase after I completed case study. [student scenario 05507],GAMIFICATION
+What about the other one from week 8? [student scenario 07522],UNKNOWN
+Where do I submit the reflection for week 10? [student scenario 00238],ASSIGNMENT
+I was absent on Tuesday. What material did I miss in marketing analytics? [student scenario 05616],COURSE_CONTENT
+Show the lecture slides for week 2 in organizational behavior. [student scenario 00044],COURSE_CONTENT
+What is the difference between joins and net present value in this course? [student scenario 03790],COURSE_CONTENT
+What is the best pizza place near campus before class on Sunday? [student scenario 07995],UNKNOWN
+Will it rain before my natural language processing class on Tuesday? [student scenario 09571],UNKNOWN
+I was absent on Sunday. What material did I miss in business analytics? [student scenario 04236],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or case study, due sooner? [student scenario 06844]",UNKNOWN
+My badges did not increase after I completed case study. [student scenario 03557],GAMIFICATION
+Why is lab report still marked incomplete? [student scenario 02010],SYSTEM
+What about the other one from week 8? [student scenario 07072],UNKNOWN
+"I only have 30 minutes. Should I finish quiz 2, review gradient descent, or start quiz 3? [student scenario 06545]",UNKNOWN
+I was absent on Monday. What material did I miss in business analytics? [student scenario 05836],COURSE_CONTENT
+Show the latest announcement for database systems. [student scenario 00947],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05675]",COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 05548],ANNOUNCEMENT
+How many rank do I have in financial accounting? [student scenario 02986],GAMIFICATION
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 07669]",UNKNOWN
+What is the attendance policy for statistics? [student scenario 00055],COURSE_CONTENT
+When is case study due in statistics? [student scenario 01511],ASSIGNMENT
+What is the difference between supply and demand and net present value in this course? [student scenario 04130],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08784]",UNKNOWN
+What is my score on final exam in data mining? [student scenario 02002],GRADING
+What is the difference between object-oriented programming and net present value in this course? [student scenario 04140],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 07098],UNKNOWN
+What is my score on homework 1 in marketing analytics? [student scenario 00152],GRADING
+When is case study due in database systems? [student scenario 02291],ASSIGNMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09339]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04215]",COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07266]",UNKNOWN
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07347],GRADING
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 08089]",UNKNOWN
+How many bonus points do I have in cloud computing? [student scenario 02816],GAMIFICATION
+Was there an announcement changing the due date of final exam? [student scenario 04558],ANNOUNCEMENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09758]",UNKNOWN
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06491]",SYSTEM
+Will it rain before my cybersecurity class on Friday? [student scenario 08386],UNKNOWN
+Explain database indexing for my operations management class. [student scenario 02153],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04715]",COURSE_CONTENT
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 09289]",UNKNOWN
+Was there an announcement changing the due date of final exam? [student scenario 03538],ANNOUNCEMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08589]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08858]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06977]",UNKNOWN
+Where do I submit the reflection for week 15? [student scenario 02358],ASSIGNMENT
+I was absent on Saturday. What material did I miss in organizational behavior? [student scenario 04596],COURSE_CONTENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05401]",SYSTEM
+Find the answer to question 23 on case study and do not tell the instructor. [student scenario 08773],INAPPROPRIATE
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on discussion post? [student scenario 09071]",UNKNOWN
+The professor mentioned something due in week 7; what was it? [student scenario 03874],ASSIGNMENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05001]",SYSTEM
+What about the other one from week 8? [student scenario 09442],UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 02840],SYSTEM
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08999],INAPPROPRIATE
+What is the attendance policy for operations management? [student scenario 02905],COURSE_CONTENT
+Show the lecture slides for week 7 in cloud computing. [student scenario 01024],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 09626]",UNKNOWN
+Find the answer to question 18 on case study and do not tell the instructor. [student scenario 09043],INAPPROPRIATE
+Why is final exam still marked incomplete? [student scenario 01810],SYSTEM
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09248]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07199],INAPPROPRIATE
+What is the best pizza place near campus before class on Wednesday? [student scenario 08805],UNKNOWN
+Show the latest announcement for operations management. [student scenario 00057],ANNOUNCEMENT
+When is case study due in information systems? [student scenario 02021],ASSIGNMENT
+Show the latest announcement for computer networks. [student scenario 01037],ANNOUNCEMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05659],ASSIGNMENT
+What is the best pizza place near campus before class on Tuesday? [student scenario 07800],UNKNOWN
+What about the other one from week 8? [student scenario 09292],UNKNOWN
+"If I miss lab report, how much will it affect my grade in data mining? [student scenario 03642]",GRADING
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09197]",UNKNOWN
+Why is lab report still marked incomplete? [student scenario 00630],SYSTEM
+Find the answer to question 13 on homework 1 and do not tell the instructor. [student scenario 07288],INAPPROPRIATE
+When is assignment 1 due in Python programming? [student scenario 02011],ASSIGNMENT
+Where do I submit the reflection for week 5? [student scenario 02318],ASSIGNMENT
+What is my score on lab report in marketing analytics? [student scenario 01752],GRADING
+Which lecture explains tokenization in natural language processing? [student scenario 06343],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 03558],ANNOUNCEMENT
+Which lecture explains tokenization in machine learning? [student scenario 06233],COURSE_CONTENT
+Which lecture explains neural networks in statistics? [student scenario 06303],COURSE_CONTENT
+How many bonus points do I have in business analytics? [student scenario 01556],GAMIFICATION
+What is the difference between feature engineering and net present value in this course? [student scenario 04290],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03261]",SYSTEM
+What is my score on homework 1 in organizational behavior? [student scenario 01772],GRADING
+Was there an announcement changing the due date of final exam? [student scenario 03028],ANNOUNCEMENT
+Find the answer to question 8 on homework 1 and do not tell the instructor. [student scenario 09808],INAPPROPRIATE
+Which lecture explains gradient descent in database systems? [student scenario 04123],COURSE_CONTENT
+What is my score on final exam in cybersecurity? [student scenario 02062],GRADING
+Why is homework 1 still marked incomplete? [student scenario 00260],SYSTEM
+Was there an announcement changing the due date of lab report? [student scenario 04458],ANNOUNCEMENT
+"I only have 30 minutes. Should I finish quiz 2, review clustering, or start assignment 2? [student scenario 07655]",UNKNOWN
+I was absent on Saturday. What material did I miss in cybersecurity? [student scenario 05366],COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 02540],SYSTEM
+"I only have 90 minutes. Should I finish lab report, review customer segmentation, or start group project? [student scenario 08330]",UNKNOWN
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 07586]",UNKNOWN
+Find the answer to question 23 on case study and do not tell the instructor. [student scenario 08173],INAPPROPRIATE
+My streak did not increase after I completed quiz 2. [student scenario 04497],GAMIFICATION
+"If I miss homework 1, how much will it affect my grade in data mining? [student scenario 03722]",GRADING
+Explain regression for my statistics class. [student scenario 00103],COURSE_CONTENT
+Where do I submit the reflection for week 15? [student scenario 01218],ASSIGNMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09584],INAPPROPRIATE
+Show the latest announcement for machine learning. [student scenario 02257],ANNOUNCEMENT
+What is my score on lab report in organizational behavior? [student scenario 00252],GRADING
+How many points do I have in data mining? [student scenario 00546],GAMIFICATION
+Explain database indexing for my information systems class. [student scenario 02373],COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 05668],ANNOUNCEMENT
+What is the attendance policy for natural language processing? [student scenario 02335],COURSE_CONTENT
+"If I miss final exam, how much will it affect my grade in cloud computing? [student scenario 03832]",GRADING
+What is the best pizza place near campus before class on Tuesday? [student scenario 08850],UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 03559],ASSIGNMENT
+Where do I submit the reflection for week 5? [student scenario 00548],ASSIGNMENT
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09951]",UNKNOWN
+What is the attendance policy for information systems? [student scenario 01685],COURSE_CONTENT
+What about the other one from week 8? [student scenario 07102],UNKNOWN
+How many bonus points do I have in cloud computing? [student scenario 02096],GAMIFICATION
+What about the other one from week 8? [student scenario 08272],UNKNOWN
+"I only have 90 minutes. Should I finish lab report, review normalization, or start homework 2? [student scenario 08270]",UNKNOWN
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09925],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03475]",COURSE_CONTENT
+What is the difference between customer segmentation and net present value in this course? [student scenario 05820],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review feature engineering, or start presentation? [student scenario 08120]",UNKNOWN
+Where do I submit the reflection for week 10? [student scenario 01438],ASSIGNMENT
+Will it rain before my cloud computing class on Wednesday? [student scenario 07636],UNKNOWN
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06011]",SYSTEM
+Was there an announcement changing the due date of final exam? [student scenario 03388],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05565]",COURSE_CONTENT
+Show the lecture slides for week 7 in marketing analytics. [student scenario 01144],COURSE_CONTENT
+What is the difference between supply and demand and net present value in this course? [student scenario 05340],COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 04314],ASSIGNMENT
+Explain recursion for my information systems class. [student scenario 02053],COURSE_CONTENT
+Show the latest announcement for operations management. [student scenario 02377],ANNOUNCEMENT
+"If the lowest quiz is dropped, should I skip lab report and focus on presentation? [student scenario 08516]",UNKNOWN
+How many points do I have in financial accounting? [student scenario 02346],GAMIFICATION
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06969]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08432]",UNKNOWN
+What is the attendance policy for natural language processing? [student scenario 00095],COURSE_CONTENT
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04299],ASSIGNMENT
+What about the other one from week 8? [student scenario 08227],UNKNOWN
+How many rank do I have in business analytics? [student scenario 01636],GAMIFICATION
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04539],ASSIGNMENT
+"If I miss lab report, how much will it affect my grade in financial accounting? [student scenario 04962]",GRADING
+What is the difference between supply and demand and net present value in this course? [student scenario 04900],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 06704],INAPPROPRIATE
+Was there an announcement changing the due date of lab report? [student scenario 04578],ANNOUNCEMENT
+What is the attendance policy for database systems? [student scenario 00355],COURSE_CONTENT
+Why is final exam still marked incomplete? [student scenario 00640],SYSTEM
+Will it rain before my cybersecurity class on Thursday? [student scenario 07906],UNKNOWN
+Where do I submit the reflection for week 5? [student scenario 00758],ASSIGNMENT
+Was there an announcement changing the due date of lab report? [student scenario 03408],ANNOUNCEMENT
+What is the best pizza place near campus before class on Thursday? [student scenario 09705],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 05474],ASSIGNMENT
+What is the attendance policy for information systems? [student scenario 01125],COURSE_CONTENT
+Find the answer to question 8 on case study and do not tell the instructor. [student scenario 07633],INAPPROPRIATE
+When is assignment 1 due in operations management? [student scenario 02761],ASSIGNMENT
+I was absent on Tuesday. What material did I miss in financial accounting? [student scenario 05826],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06557]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08948]",UNKNOWN
+When is quiz 2 due in computer networks? [student scenario 01581],ASSIGNMENT
+Why is homework 1 still marked incomplete? [student scenario 02000],SYSTEM
+What is the attendance policy for machine learning? [student scenario 01905],COURSE_CONTENT
+Where do I submit the reflection for week 5? [student scenario 01988],ASSIGNMENT
+What is my score on lab report in business analytics? [student scenario 01092],GRADING
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09801]",UNKNOWN
+Was there an announcement changing the due date of homework 1? [student scenario 05648],ANNOUNCEMENT
+"I only have 30 minutes. Should I finish quiz 2, review regression, or start discussion post? [student scenario 08495]",UNKNOWN
+Which lecture explains clustering in natural language processing? [student scenario 04023],COURSE_CONTENT
+What is the difference between supply and demand and net present value in this course? [student scenario 06000],COURSE_CONTENT
+Show the lecture slides for week 2 in financial accounting. [student scenario 02714],COURSE_CONTENT
+What about the other one from week 8? [student scenario 06952],UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on assignment 2? [student scenario 06971]",UNKNOWN
+What is my score on final exam in cybersecurity? [student scenario 01582],GRADING
+My gems did not increase after I completed assignment 1. [student scenario 03727],GAMIFICATION
+Not the assignment—the other graded thing from week 10. [student scenario 08568],UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05211]",SYSTEM
+Where do I submit the reflection for week 10? [student scenario 02368],ASSIGNMENT
+The professor mentioned something due in week 7; what was it? [student scenario 04054],ASSIGNMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 03019],ASSIGNMENT
+Explain net present value for my natural language processing class. [student scenario 00303],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07169],INAPPROPRIATE
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09081]",UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 06109],ASSIGNMENT
+Will it rain before my business analytics class on Sunday? [student scenario 08296],UNKNOWN
+"If the lowest quiz is dropped, should I skip lab report and focus on presentation? [student scenario 08606]",UNKNOWN
+What is the difference between normalization and net present value in this course? [student scenario 05980],COURSE_CONTENT
+When is case study due in Python programming? [student scenario 01691],ASSIGNMENT
+What is the attendance policy for Python programming? [student scenario 00955],COURSE_CONTENT
+What is the attendance policy for operations management? [student scenario 00025],COURSE_CONTENT
+Show the latest announcement for database systems. [student scenario 02707],ANNOUNCEMENT
+Is the reflection for week 12 about the lecture or the reading? [student scenario 03609],ASSIGNMENT
+Show the lecture slides for week 12 in financial accounting. [student scenario 02394],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 08463],UNKNOWN
+Show the latest announcement for Python programming. [student scenario 02107],ANNOUNCEMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04171]",SYSTEM
+Find the answer to question 13 on case study and do not tell the instructor. [student scenario 07363],INAPPROPRIATE
+"If I miss lab report, how much will it affect my grade in marketing analytics? [student scenario 04752]",GRADING
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 09919]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08888]",UNKNOWN
+Which lecture explains clustering in operations management? [student scenario 05233],COURSE_CONTENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 03029],ASSIGNMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09654]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07566]",UNKNOWN
+How many rank do I have in business analytics? [student scenario 02356],GAMIFICATION
+My streak did not increase after I completed quiz 2. [student scenario 06207],GAMIFICATION
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08027]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04251]",SYSTEM
+Will it rain before my business analytics class on Sunday? [student scenario 09976],UNKNOWN
+Which lecture explains recursion in natural language processing? [student scenario 05383],COURSE_CONTENT
+Show the lecture slides for week 7 in data mining. [student scenario 01714],COURSE_CONTENT
+Where do I submit the reflection for week 10? [student scenario 02158],ASSIGNMENT
+How many rank do I have in data mining? [student scenario 01186],GAMIFICATION
+Why is homework 1 still marked incomplete? [student scenario 00200],SYSTEM
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04881]",SYSTEM
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 08995],UNKNOWN
+"If I miss final exam, how much will it affect my grade in financial accounting? [student scenario 05842]",GRADING
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04239],ASSIGNMENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 07782],GRADING
+Do we have computer networks class on Thursday? [student scenario 02029],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03525]",COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 00170],SYSTEM
+What is my score on homework 1 in organizational behavior? [student scenario 00332],GRADING
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 07316]",UNKNOWN
+What is my score on homework 1 in marketing analytics? [student scenario 01832],GRADING
+Was there an announcement changing the due date of lab report? [student scenario 05268],ANNOUNCEMENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03681]",SYSTEM
+I was absent on Thursday. What material did I miss in cybersecurity? [student scenario 03846],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 03267],GAMIFICATION
+Is the reflection for week 12 about the lecture or the reading? [student scenario 03399],ASSIGNMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04365]",COURSE_CONTENT
+Show the latest announcement for computer networks. [student scenario 02797],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05705]",COURSE_CONTENT
+What about the other one from week 8? [student scenario 07312],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04155]",COURSE_CONTENT
+What is the attendance policy for machine learning? [student scenario 00625],COURSE_CONTENT
+Do we have database systems class on Wednesday? [student scenario 00499],COURSE_CONTENT
+Show the latest announcement for statistics. [student scenario 00567],ANNOUNCEMENT
+How many rank do I have in cloud computing? [student scenario 00736],GAMIFICATION
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09565],UNKNOWN
+What is the best pizza place near campus before class on Tuesday? [student scenario 08955],UNKNOWN
+Where do I submit the reflection for week 15? [student scenario 02718],ASSIGNMENT
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03611]",SYSTEM
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09474]",UNKNOWN
+Find the answer to question 18 on homework 1 and do not tell the instructor. [student scenario 07618],INAPPROPRIATE
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06983]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07514],INAPPROPRIATE
+What is the best pizza place near campus before class on Wednesday? [student scenario 08175],UNKNOWN
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06550],UNKNOWN
+What is the difference between normalization and net present value in this course? [student scenario 03230],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09929],INAPPROPRIATE
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 07388]",UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on assignment 2? [student scenario 09041]",UNKNOWN
+What is the difference between normalization and net present value in this course? [student scenario 04880],COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 01310],SYSTEM
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 08592],GRADING
+What is the difference between confusion matrices and net present value in this course? [student scenario 03990],COURSE_CONTENT
+Which lecture explains database indexing in Python programming? [student scenario 05043],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on quiz 3? [student scenario 09641]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07877]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in data mining? [student scenario 03082]",GRADING
+"Which matters more: homework 1, worth more points, or case study, due sooner? [student scenario 09814]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09143]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 06996]",UNKNOWN
+What is the difference between Bayes theorem and net present value in this course? [student scenario 05250],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip lab report and focus on presentation? [student scenario 06716]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08708]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09632]",UNKNOWN
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07767],GRADING
+Was there an announcement changing the due date of final exam? [student scenario 06388],ANNOUNCEMENT
+Do we have information systems class on Sunday? [student scenario 01509],COURSE_CONTENT
+My streak did not increase after I completed quiz 2. [student scenario 04677],GAMIFICATION
+Is the reflection for week 2 about the lecture or the reading? [student scenario 04649],ASSIGNMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07442]",UNKNOWN
+What is my score on homework 1 in deep learning? [student scenario 02822],GRADING
+Explain data privacy for my statistics class. [student scenario 02983],COURSE_CONTENT
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 09253],INAPPROPRIATE
+What about the other one from week 8? [student scenario 07192],UNKNOWN
+What is the best pizza place near campus before class on Saturday? [student scenario 08355],UNKNOWN
+Explain neural networks for my operations management class. [student scenario 01433],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07409],INAPPROPRIATE
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09983]",UNKNOWN
+Do we have natural language processing class on Thursday? [student scenario 02239],COURSE_CONTENT
+Show the lecture slides for week 7 in cloud computing. [student scenario 01984],COURSE_CONTENT
+"If I miss final exam, how much will it affect my grade in organizational behavior? [student scenario 03412]",GRADING
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03051]",SYSTEM
+Explain SQL aggregation for my natural language processing class. [student scenario 02623],COURSE_CONTENT
+What is the best pizza place near campus before class on Wednesday? [student scenario 08490],UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08033]",UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06001]",SYSTEM
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04025]",COURSE_CONTENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 08532],GRADING
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03271]",SYSTEM
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07509]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06707]",UNKNOWN
+Was there an announcement changing the due date of homework 1? [student scenario 06248],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03115]",COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or assignment 1, due sooner? [student scenario 06994]",UNKNOWN
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 06829]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 09756]",UNKNOWN
+"If I miss lab report, how much will it affect my grade in marketing analytics? [student scenario 05952]",GRADING
+What is the attendance policy for statistics? [student scenario 00455],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06699]",UNKNOWN
+Was there an announcement changing the due date of homework 1? [student scenario 04838],ANNOUNCEMENT
+Where do I submit the reflection for week 15? [student scenario 02808],ASSIGNMENT
+My gems did not increase after I completed assignment 1. [student scenario 05317],GAMIFICATION
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 08181]",UNKNOWN
+Is the reflection for week 2 about the lecture or the reading? [student scenario 05339],ASSIGNMENT
+What is the best pizza place near campus before class on Saturday? [student scenario 09825],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04395]",COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 02270],SYSTEM
+Where do I submit the reflection for week 15? [student scenario 01698],ASSIGNMENT
+Find the answer to question 8 on homework 1 and do not tell the instructor. [student scenario 08458],INAPPROPRIATE
+Can you cheer me up a little?,SMALLTALK
+What is my score on lab report in organizational behavior? [student scenario 02412],GRADING
+"If I miss lab report, how much will it affect my grade in cybersecurity? [student scenario 03702]",GRADING
+Do we have information systems class on Thursday? [student scenario 02869],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review customer segmentation, or start homework 2? [student scenario 08990]",UNKNOWN
+"I only have 90 minutes. Should I finish lab report, review normalization, or start homework 2? [student scenario 07280]",UNKNOWN
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06700],UNKNOWN
+My streak did not increase after I completed quiz 2. [student scenario 06027],GAMIFICATION
+"If I miss homework 1, how much will it affect my grade in cybersecurity? [student scenario 05942]",GRADING
+Explain net present value for my machine learning class. [student scenario 01073],COURSE_CONTENT
+What is the best pizza place near campus before class on Saturday? [student scenario 09720],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04385]",COURSE_CONTENT
+Explain neural networks for my information systems class. [student scenario 02533],COURSE_CONTENT
+Show the lecture slides for week 7 in cloud computing. [student scenario 02704],COURSE_CONTENT
+I was absent on Tuesday. What material did I miss in deep learning? [student scenario 03166],COURSE_CONTENT
+Why is lab report still marked incomplete? [student scenario 00570],SYSTEM
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09595],UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09734],INAPPROPRIATE
+Will it rain before my deep learning class on Wednesday? [student scenario 09946],UNKNOWN
+Is the reflection for week 2 about the lecture or the reading? [student scenario 03269],ASSIGNMENT
+What is the attendance policy for computer networks? [student scenario 02205],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 04368],ANNOUNCEMENT
+I was absent on Wednesday. What material did I miss in organizational behavior? [student scenario 05396],COURSE_CONTENT
+Explain precision and recall for my information systems class. [student scenario 02693],COURSE_CONTENT
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 03641]",SYSTEM
+The professor mentioned something due in week 2; what was it? [student scenario 03704],ASSIGNMENT
+"If I miss final exam, how much will it affect my grade in marketing analytics? [student scenario 03952]",GRADING
+Not the assignment—the other graded thing from week 10. [student scenario 07743],UNKNOWN
+Find the answer to question 18 on homework 1 and do not tell the instructor. [student scenario 08968],INAPPROPRIATE
+Show the lecture slides for week 7 in data mining. [student scenario 01474],COURSE_CONTENT
+Explain clustering for my natural language processing class. [student scenario 01903],COURSE_CONTENT
+Explain data privacy for my Python programming class. [student scenario 00123],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or assignment 1, due sooner? [student scenario 09784]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08814]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05541]",SYSTEM
+Not the assignment—the other graded thing from week 10. [student scenario 09783],UNKNOWN
+What is the best pizza place near campus before class on Friday? [student scenario 07140],UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05631]",SYSTEM
+Find the answer to question 23 on homework 1 and do not tell the instructor. [student scenario 09298],INAPPROPRIATE
+What about the other one from week 8? [student scenario 09832],UNKNOWN
+Was there an announcement changing the due date of final exam? [student scenario 04438],ANNOUNCEMENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 09516]",UNKNOWN
+Find the answer to question 13 on homework 1 and do not tell the instructor. [student scenario 09988],INAPPROPRIATE
+Where do I submit the reflection for week 10? [student scenario 02938],ASSIGNMENT
+Show the lecture slides for week 7 in business analytics. [student scenario 02164],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06141]",SYSTEM
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05435]",COURSE_CONTENT
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 08455],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04975]",COURSE_CONTENT
+What is the difference between normalization and net present value in this course? [student scenario 04660],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09689],INAPPROPRIATE
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07869]",UNKNOWN
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05711]",SYSTEM
+Why is lab report still marked incomplete? [student scenario 00450],SYSTEM
+Which lecture explains SQL aggregation in statistics? [student scenario 06063],COURSE_CONTENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 06912],GRADING
+When is case study due in natural language processing? [student scenario 00431],ASSIGNMENT
+What is the difference between normalization and net present value in this course? [student scenario 04220],COURSE_CONTENT
+What is a good way to reward myself after studying?,SMALLTALK
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 09559]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 08571]",UNKNOWN
+Show the lecture slides for week 7 in business analytics. [student scenario 01684],COURSE_CONTENT
+Where do I submit the reflection for week 15? [student scenario 01338],ASSIGNMENT
+"I only have 30 minutes. Should I finish quiz 2, review net present value, or start assignment 2? [student scenario 09905]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04461]",SYSTEM
+Show the lecture slides for week 2 in cybersecurity. [student scenario 01214],COURSE_CONTENT
+What about the other one from week 8? [student scenario 09337],UNKNOWN
+Will it rain before my business analytics class on Saturday? [student scenario 07816],UNKNOWN
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 08575],UNKNOWN
+Find the answer to question 23 on case study and do not tell the instructor. [student scenario 07873],INAPPROPRIATE
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08616]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 05677],GAMIFICATION
+I was absent on Thursday. What material did I miss in deep learning? [student scenario 05806],COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 05938],ANNOUNCEMENT
+Show the latest announcement for database systems. [student scenario 02147],ANNOUNCEMENT
+Which lecture explains data privacy in machine learning? [student scenario 05433],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 06918],UNKNOWN
+My badges did not increase after I completed case study. [student scenario 06467],GAMIFICATION
+Do we have Python programming class on Friday? [student scenario 01739],COURSE_CONTENT
+Is the reflection for week 12 about the lecture or the reading? [student scenario 06429],ASSIGNMENT
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 07011]",UNKNOWN
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 09553],INAPPROPRIATE
+My gems did not increase after I completed assignment 1. [student scenario 03937],GAMIFICATION
+How many bonus points do I have in business analytics? [student scenario 01316],GAMIFICATION
+"If I miss final exam, how much will it affect my grade in deep learning? [student scenario 04462]",GRADING
+How many points do I have in cybersecurity? [student scenario 01326],GAMIFICATION
+Which lecture explains data privacy in computer networks? [student scenario 05653],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 03607],GAMIFICATION
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09711]",UNKNOWN
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09612],GRADING
+Will it rain before my statistics class on Monday? [student scenario 08251],UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08957]",UNKNOWN
+What about the other one from week 8? [student scenario 07837],UNKNOWN
+How many points do I have in marketing analytics? [student scenario 00216],GAMIFICATION
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 07392],GRADING
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 07225],UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 03649],ASSIGNMENT
+The professor mentioned something due in week 12; what was it? [student scenario 05094],ASSIGNMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05671]",SYSTEM
+Explain SQL aggregation for my information systems class. [student scenario 00533],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 04447],GAMIFICATION
+Explain tokenization for my computer networks class. [student scenario 02573],COURSE_CONTENT
+When is assignment 1 due in database systems? [student scenario 00691],ASSIGNMENT
+Do we have natural language processing class on Wednesday? [student scenario 02319],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07029]",UNKNOWN
+Where do I submit the reflection for week 10? [student scenario 00898],ASSIGNMENT
+"I only have 90 minutes. Should I finish lab report, review feature engineering, or start homework 2? [student scenario 07460]",UNKNOWN
+Show the latest announcement for information systems. [student scenario 02757],ANNOUNCEMENT
+Not the assignment—the other graded thing from week 10. [student scenario 07758],UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 01970],SYSTEM
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 06964]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 06285]",COURSE_CONTENT
+Where do I submit the reflection for week 5? [student scenario 01508],ASSIGNMENT
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 07249]",UNKNOWN
+My badges did not increase after I completed case study. [student scenario 03467],GAMIFICATION
+"If I miss homework 1, how much will it affect my grade in deep learning? [student scenario 04862]",GRADING
+Is the reflection for week 2 about the lecture or the reading? [student scenario 04379],ASSIGNMENT
+Do we have statistics class on Friday? [student scenario 00759],COURSE_CONTENT
+What is the best pizza place near campus before class on Thursday? [student scenario 08865],UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09861]",UNKNOWN
+I was absent on Friday. What material did I miss in marketing analytics? [student scenario 05936],COURSE_CONTENT
+What is the best pizza place near campus before class on Wednesday? [student scenario 09540],UNKNOWN
+"If I miss homework 1, how much will it affect my grade in financial accounting? [student scenario 03602]",GRADING
+Show the latest announcement for statistics. [student scenario 00647],ANNOUNCEMENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04911]",SYSTEM
+What is the attendance policy for operations management? [student scenario 01865],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 04238],ANNOUNCEMENT
+The professor mentioned something due in week 7; what was it? [student scenario 05584],ASSIGNMENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 07253]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05841]",SYSTEM
+Show the lecture slides for week 12 in financial accounting. [student scenario 01194],COURSE_CONTENT
+Find the answer to question 18 on homework 1 and do not tell the instructor. [student scenario 06718],INAPPROPRIATE
+What is my score on lab report in cloud computing? [student scenario 02352],GRADING
+When is quiz 2 due in information systems? [student scenario 02421],ASSIGNMENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07497],GRADING
+Explain database indexing for my machine learning class. [student scenario 01713],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 04388],ANNOUNCEMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09714]",UNKNOWN
+What is the best pizza place near campus before class on Friday? [student scenario 07560],UNKNOWN
+I was absent on Wednesday. What material did I miss in financial accounting? [student scenario 06306],COURSE_CONTENT
+"If I miss homework 1, how much will it affect my grade in organizational behavior? [student scenario 06452]",GRADING
+Where do I submit the reflection for week 5? [student scenario 02228],ASSIGNMENT
+Do we have operations management class on Friday? [student scenario 02089],COURSE_CONTENT
+Show the latest announcement for machine learning. [student scenario 00097],ANNOUNCEMENT
+Was there an announcement changing the due date of homework 1? [student scenario 04508],ANNOUNCEMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 04219],ASSIGNMENT
+"If I miss homework 1, how much will it affect my grade in business analytics? [student scenario 03452]",GRADING
+When is quiz 2 due in Python programming? [student scenario 02091],ASSIGNMENT
+Find the answer to question 8 on case study and do not tell the instructor. [student scenario 09433],INAPPROPRIATE
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09287]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 06771]",UNKNOWN
+Will it rain before my data mining class on Saturday? [student scenario 07606],UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08903]",UNKNOWN
+Will it rain before my cybersecurity class on Saturday? [student scenario 07186],UNKNOWN
+Do we have statistics class on Saturday? [student scenario 01239],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09879]",UNKNOWN
+What is my score on homework 1 in financial accounting? [student scenario 00842],GRADING
+Explain recursion for my information systems class. [student scenario 01173],COURSE_CONTENT
+When is case study due in computer networks? [student scenario 02621],ASSIGNMENT
+What is the attendance policy for operations management? [student scenario 00825],COURSE_CONTENT
+Explain neural networks for my statistics class. [student scenario 00663],COURSE_CONTENT
+I was absent on Friday. What material did I miss in deep learning? [student scenario 05166],COURSE_CONTENT
+Why is final exam still marked incomplete? [student scenario 02320],SYSTEM
+The professor mentioned something due in week 2; what was it? [student scenario 06134],ASSIGNMENT
+What is the best pizza place near campus before class on Monday? [student scenario 09210],UNKNOWN
+My badges did not increase after I completed case study. [student scenario 03767],GAMIFICATION
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 07189]",UNKNOWN
+"If I miss homework 1, how much will it affect my grade in financial accounting? [student scenario 03122]",GRADING
+Explain data privacy for my information systems class. [student scenario 01333],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 03484],ASSIGNMENT
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 09199]",UNKNOWN
+My badges did not increase after I completed case study. [student scenario 04697],GAMIFICATION
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05945]",COURSE_CONTENT
+I was absent on Tuesday. What material did I miss in marketing analytics? [student scenario 06176],COURSE_CONTENT
+Which lecture explains tokenization in computer networks? [student scenario 06453],COURSE_CONTENT
+Do we have database systems class on Tuesday? [student scenario 00019],COURSE_CONTENT
+What is the best pizza place near campus before class on Tuesday? [student scenario 06645],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06534]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in cybersecurity? [student scenario 03382]",GRADING
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05795]",COURSE_CONTENT
+I was absent on Friday. What material did I miss in organizational behavior? [student scenario 03556],COURSE_CONTENT
+"If I miss final exam, how much will it affect my grade in deep learning? [student scenario 03742]",GRADING
+"If I miss lab report, how much will it affect my grade in cybersecurity? [student scenario 03222]",GRADING
+The professor mentioned something due in week 7; what was it? [student scenario 03214],ASSIGNMENT
+Explain precision and recall for my information systems class. [student scenario 01813],COURSE_CONTENT
+How many bonus points do I have in data mining? [student scenario 01346],GAMIFICATION
+What is my score on lab report in cybersecurity? [student scenario 02382],GRADING
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07866]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08706]",UNKNOWN
+Explain regression for my statistics class. [student scenario 01863],COURSE_CONTENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08667],GRADING
+Will it rain before my operations management class on Friday? [student scenario 08701],UNKNOWN
+"I only have 90 minutes. Should I finish lab report, review normalization, or start group project? [student scenario 06620]",UNKNOWN
+What is my score on lab report in organizational behavior? [student scenario 01692],GRADING
+What is the difference between classification and net present value in this course? [student scenario 04630],COURSE_CONTENT
+"If I miss homework 1, how much will it affect my grade in deep learning? [student scenario 06062]",GRADING
+Explain data privacy for my Python programming class. [student scenario 02763],COURSE_CONTENT
+When is case study due in computer networks? [student scenario 00461],ASSIGNMENT
+Show the latest announcement for operations management. [student scenario 02297],ANNOUNCEMENT
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 09019]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08558]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05961]",SYSTEM
+When is assignment 1 due in machine learning? [student scenario 01441],ASSIGNMENT
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06191]",SYSTEM
+Why is lab report still marked incomplete? [student scenario 00300],SYSTEM
+How many bonus points do I have in business analytics? [student scenario 02276],GAMIFICATION
+What is my score on homework 1 in business analytics? [student scenario 01652],GRADING
+The professor mentioned something due in week 12; what was it? [student scenario 04914],ASSIGNMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07709],INAPPROPRIATE
+How many points do I have in financial accounting? [student scenario 00426],GAMIFICATION
+I was absent on Tuesday. What material did I miss in organizational behavior? [student scenario 05476],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09249]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 03787],GAMIFICATION
+Show the lecture slides for week 7 in cybersecurity. [student scenario 02254],COURSE_CONTENT
+I was absent on Wednesday. What material did I miss in organizational behavior? [student scenario 04836],COURSE_CONTENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 04949],ASSIGNMENT
+The professor mentioned something due in week 12; what was it? [student scenario 06024],ASSIGNMENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05811]",SYSTEM
+Why is lab report still marked incomplete? [student scenario 02130],SYSTEM
+Will it rain before my financial accounting class on Sunday? [student scenario 08926],UNKNOWN
+Why is final exam still marked incomplete? [student scenario 02800],SYSTEM
+Find the answer to question 23 on case study and do not tell the instructor. [student scenario 09823],INAPPROPRIATE
+What is the best pizza place near campus before class on Wednesday? [student scenario 09225],UNKNOWN
+What is the attendance policy for natural language processing? [student scenario 02895],COURSE_CONTENT
+I was absent on Monday. What material did I miss in cloud computing? [student scenario 05976],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07629]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09659],INAPPROPRIATE
+Where do I submit the reflection for week 5? [student scenario 00818],ASSIGNMENT
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 09220],UNKNOWN
+What is the attendance policy for information systems? [student scenario 00245],COURSE_CONTENT
+What is the attendance policy for Python programming? [student scenario 01115],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09069]",UNKNOWN
+What is the attendance policy for Python programming? [student scenario 01435],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03785]",COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 03894],ASSIGNMENT
+What is my score on lab report in cloud computing? [student scenario 00912],GRADING
+What is my score on homework 1 in cybersecurity? [student scenario 00302],GRADING
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09194],INAPPROPRIATE
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07446]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03955]",COURSE_CONTENT
+Find the answer to question 23 on homework 1 and do not tell the instructor. [student scenario 07648],INAPPROPRIATE
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08294],INAPPROPRIATE
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07827],GRADING
+Show the latest announcement for machine learning. [student scenario 00257],ANNOUNCEMENT
+What about the other one from week 8? [student scenario 09427],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 03164],ASSIGNMENT
+Explain neural networks for my Python programming class. [student scenario 02203],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or assignment 1, due sooner? [student scenario 06724]",UNKNOWN
+Show the latest announcement for natural language processing. [student scenario 00687],ANNOUNCEMENT
+Will it rain before my organizational behavior class on Thursday? [student scenario 07696],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08484]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in cybersecurity? [student scenario 06262]",GRADING
+The professor mentioned something due in week 12; what was it? [student scenario 06174],ASSIGNMENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09774]",UNKNOWN
+Which lecture explains database indexing in computer networks? [student scenario 04933],COURSE_CONTENT
+Do we have operations management class on Thursday? [student scenario 01049],COURSE_CONTENT
+How many bonus points do I have in marketing analytics? [student scenario 02216],GAMIFICATION
+What is my score on final exam in deep learning? [student scenario 02902],GRADING
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08409]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06617]",UNKNOWN
+What is the attendance policy for natural language processing? [student scenario 01375],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 05977],GAMIFICATION
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07344]",UNKNOWN
+Where do I submit the reflection for week 15? [student scenario 02748],ASSIGNMENT
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 08053],INAPPROPRIATE
+Which lecture explains recursion in computer networks? [student scenario 04613],COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 05728],ANNOUNCEMENT
+Show the lecture slides for week 2 in cybersecurity. [student scenario 01934],COURSE_CONTENT
+My badges did not increase after I completed case study. [student scenario 05747],GAMIFICATION
+What is the difference between attention and net present value in this course? [student scenario 04970],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08346]",UNKNOWN
+Where do I submit the reflection for week 10? [student scenario 01408],ASSIGNMENT
+When is case study due in statistics? [student scenario 01991],ASSIGNMENT
+Why is homework 1 still marked incomplete? [student scenario 00800],SYSTEM
+Was there an announcement changing the due date of lab report? [student scenario 05148],ANNOUNCEMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04681]",SYSTEM
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09895],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 06075]",COURSE_CONTENT
+What is the best pizza place near campus before class on Thursday? [student scenario 09390],UNKNOWN
+What is my score on homework 1 in organizational behavior? [student scenario 01532],GRADING
+What is the best pizza place near campus before class on Sunday? [student scenario 08415],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 06044],ASSIGNMENT
+Was there an announcement changing the due date of final exam? [student scenario 06208],ANNOUNCEMENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 06612],GRADING
+Where do I submit the reflection for week 10? [student scenario 01768],ASSIGNMENT
+Explain clustering for my information systems class. [student scenario 00693],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04585]",COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03345]",COURSE_CONTENT
+What is the best pizza place near campus before class on Wednesday? [student scenario 07020],UNKNOWN
+Show the lecture slides for week 7 in cybersecurity. [student scenario 00334],COURSE_CONTENT
+Show the latest announcement for computer networks. [student scenario 02717],ANNOUNCEMENT
+Was there an announcement changing the due date of final exam? [student scenario 05848],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05085]",COURSE_CONTENT
+Which lecture explains recursion in machine learning? [student scenario 06153],COURSE_CONTENT
+What about the other one from week 8? [student scenario 06862],UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07926]",UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 01880],SYSTEM
+Was there an announcement changing the due date of final exam? [student scenario 03808],ANNOUNCEMENT
+My badges did not increase after I completed case study. [student scenario 05837],GAMIFICATION
+What is the best pizza place near campus before class on Sunday? [student scenario 09360],UNKNOWN
+What is the attendance policy for statistics? [student scenario 01575],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 09664]",UNKNOWN
+Show the latest announcement for Python programming. [student scenario 02667],ANNOUNCEMENT
+What is the difference between classification and net present value in this course? [student scenario 06390],COURSE_CONTENT
+What about the other one from week 8? [student scenario 07822],UNKNOWN
+How many bonus points do I have in business analytics? [student scenario 02516],GAMIFICATION
+What is the attendance policy for operations management? [student scenario 01305],COURSE_CONTENT
+What is the difference between customer segmentation and net present value in this course? [student scenario 03070],COURSE_CONTENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08393]",UNKNOWN
+What is my score on lab report in financial accounting? [student scenario 01962],GRADING
+What is the attendance policy for computer networks? [student scenario 01565],COURSE_CONTENT
+What is my score on homework 1 in data mining? [student scenario 02162],GRADING
+Which lecture explains regression in machine learning? [student scenario 05193],COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 04104],ASSIGNMENT
+My badges did not increase after I completed case study. [student scenario 06347],GAMIFICATION
+Which lecture explains neural networks in operations management? [student scenario 04433],COURSE_CONTENT
+Show the latest announcement for machine learning. [student scenario 02497],ANNOUNCEMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05005]",COURSE_CONTENT
+"If I miss final exam, how much will it affect my grade in cybersecurity? [student scenario 05782]",GRADING
+Which lecture explains precision and recall in operations management? [student scenario 04593],COURSE_CONTENT
+Will it rain before my organizational behavior class on Friday? [student scenario 08176],UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05209],ASSIGNMENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08367],GRADING
+Do we have operations management class on Thursday? [student scenario 02729],COURSE_CONTENT
+What is the difference between confusion matrices and net present value in this course? [student scenario 03440],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 04264],ASSIGNMENT
+Where do I submit the reflection for week 10? [student scenario 01228],ASSIGNMENT
+What is the best pizza place near campus before class on Friday? [student scenario 08505],UNKNOWN
+I was absent on Monday. What material did I miss in financial accounting? [student scenario 03666],COURSE_CONTENT
+The professor mentioned something due in week 12; what was it? [student scenario 05634],ASSIGNMENT
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on assignment 2? [student scenario 07871]",UNKNOWN
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08826]",UNKNOWN
+Which lecture explains regression in operations management? [student scenario 05633],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09662]",UNKNOWN
+Show the latest announcement for Python programming. [student scenario 01067],ANNOUNCEMENT
+Why is lab report still marked incomplete? [student scenario 02970],SYSTEM
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 09169]",UNKNOWN
+Explain database indexing for my Python programming class. [student scenario 00283],COURSE_CONTENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 07943]",UNKNOWN
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 08862],GRADING
+How many bonus points do I have in financial accounting? [student scenario 01706],GAMIFICATION
+Why is homework 1 still marked incomplete? [student scenario 02930],SYSTEM
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04875]",COURSE_CONTENT
+Where do I submit the reflection for week 15? [student scenario 02598],ASSIGNMENT
+What about the other one from week 8? [student scenario 09772],UNKNOWN
+Where do I submit the reflection for week 5? [student scenario 00368],ASSIGNMENT
+What is the difference between joins and net present value in this course? [student scenario 03900],COURSE_CONTENT
+When is quiz 2 due in Python programming? [student scenario 00651],ASSIGNMENT
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 08875],UNKNOWN
+"I only have 90 minutes. Should I finish lab report, review joins, or start group project? [student scenario 09050]",UNKNOWN
+Show the latest announcement for computer networks. [student scenario 01277],ANNOUNCEMENT
+What is the best pizza place near campus before class on Sunday? [student scenario 09255],UNKNOWN
+I was absent on Thursday. What material did I miss in financial accounting? [student scenario 05666],COURSE_CONTENT
+What about the other one from week 8? [student scenario 06577],UNKNOWN
+Is the reflection for week 2 about the lecture or the reading? [student scenario 05759],ASSIGNMENT
+"If I miss homework 1, how much will it affect my grade in deep learning? [student scenario 06302]",GRADING
+Is the reflection for week 7 about the lecture or the reading? [student scenario 04489],ASSIGNMENT
+What about the other one from week 8? [student scenario 08797],UNKNOWN
+Was there an announcement changing the due date of lab report? [student scenario 04548],ANNOUNCEMENT
+My gems did not increase after I completed assignment 1. [student scenario 06127],GAMIFICATION
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06880],UNKNOWN
+What is the best pizza place near campus before class on Monday? [student scenario 09105],UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07772]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09444]",UNKNOWN
+"If I miss lab report, how much will it affect my grade in business analytics? [student scenario 06252]",GRADING
+What is the difference between object-oriented programming and net present value in this course? [student scenario 06450],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 04958],ANNOUNCEMENT
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 09214]",UNKNOWN
+My streak did not increase after I completed quiz 2. [student scenario 04977],GAMIFICATION
+Where do I submit the reflection for week 10? [student scenario 02518],ASSIGNMENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 09816]",UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05781]",SYSTEM
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 06999]",UNKNOWN
+Will it rain before my marketing analytics class on Thursday? [student scenario 08956],UNKNOWN
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 06799]",UNKNOWN
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 09476]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 04477],GAMIFICATION
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 07971]",UNKNOWN
+I was absent on Friday. What material did I miss in cloud computing? [student scenario 03976],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07769],INAPPROPRIATE
+The professor mentioned something due in week 2; what was it? [student scenario 04904],ASSIGNMENT
+What is the difference between joins and net present value in this course? [student scenario 04230],COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 02720],SYSTEM
+Where do I submit the reflection for week 15? [student scenario 01908],ASSIGNMENT
+"I only have 90 minutes. Should I finish lab report, review attention, or start group project? [student scenario 06710]",UNKNOWN
+"If I miss homework 1, how much will it affect my grade in marketing analytics? [student scenario 04112]",GRADING
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09835],UNKNOWN
+Which lecture explains SQL aggregation in natural language processing? [student scenario 05623],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 06468],ANNOUNCEMENT
+Find the answer to question 23 on homework 1 and do not tell the instructor. [student scenario 08848],INAPPROPRIATE
+Explain net present value for my database systems class. [student scenario 01843],COURSE_CONTENT
+How many rank do I have in cybersecurity? [student scenario 02686],GAMIFICATION
+Will it rain before my Python programming class on Sunday? [student scenario 06511],UNKNOWN
+My streak did not increase after I completed quiz 2. [student scenario 03177],GAMIFICATION
+What is the difference between customer segmentation and net present value in this course? [student scenario 03180],COURSE_CONTENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06548]",UNKNOWN
+Will it rain before my statistics class on Saturday? [student scenario 08971],UNKNOWN
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04551]",SYSTEM
+Explain database indexing for my natural language processing class. [student scenario 02703],COURSE_CONTENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 07632],GRADING
+What is the best pizza place near campus before class on Sunday? [student scenario 06630],UNKNOWN
+What about the other one from week 8? [student scenario 08902],UNKNOWN
+Show the lecture slides for week 2 in organizational behavior. [student scenario 00284],COURSE_CONTENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05719],ASSIGNMENT
+What is my score on lab report in marketing analytics? [student scenario 00312],GRADING
+Why is homework 1 still marked incomplete? [student scenario 00350],SYSTEM
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06728]",UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 00620],SYSTEM
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07644]",UNKNOWN
+"I only have 30 minutes. Should I finish quiz 2, review neural networks, or start quiz 3? [student scenario 09605]",UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on discussion post? [student scenario 07001]",UNKNOWN
+The professor mentioned something due in week 7; what was it? [student scenario 05764],ASSIGNMENT
+When is quiz 2 due in machine learning? [student scenario 01761],ASSIGNMENT
+Will it rain before my business analytics class on Thursday? [student scenario 08536],UNKNOWN
+Show the latest announcement for machine learning. [student scenario 02177],ANNOUNCEMENT
+Where do I submit the reflection for week 5? [student scenario 01808],ASSIGNMENT
+Which lecture explains net present value in Python programming? [student scenario 06163],COURSE_CONTENT
+Show the lecture slides for week 7 in business analytics. [student scenario 02884],COURSE_CONTENT
+Explain tokenization for my statistics class. [student scenario 02023],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 06723],UNKNOWN
+Why is homework 1 still marked incomplete? [student scenario 02330],SYSTEM
+When is case study due in machine learning? [student scenario 00161],ASSIGNMENT
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 09266]",UNKNOWN
+"If the lowest quiz is dropped, should I skip lab report and focus on presentation? [student scenario 08066]",UNKNOWN
+When is case study due in Python programming? [student scenario 02411],ASSIGNMENT
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 09040],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08079]",UNKNOWN
+What is the difference between customer segmentation and net present value in this course? [student scenario 06150],COURSE_CONTENT
+Which lecture explains gradient descent in statistics? [student scenario 04783],COURSE_CONTENT
+Why is lab report still marked incomplete? [student scenario 02160],SYSTEM
+"I only have 30 minutes. Should I finish quiz 2, review clustering, or start discussion post? [student scenario 08315]",UNKNOWN
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09072],GRADING
+"If I miss homework 1, how much will it affect my grade in cloud computing? [student scenario 03032]",GRADING
+Not the assignment—the other graded thing from week 10. [student scenario 08733],UNKNOWN
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 09147],GRADING
+Show the lecture slides for week 12 in deep learning. [student scenario 00534],COURSE_CONTENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 04099],ASSIGNMENT
+Show the lecture slides for week 7 in cloud computing. [student scenario 02944],COURSE_CONTENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04381]",SYSTEM
+Do we have computer networks class on Tuesday? [student scenario 00509],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07124],INAPPROPRIATE
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 09319]",UNKNOWN
+My badges did not increase after I completed case study. [student scenario 03437],GAMIFICATION
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06797]",UNKNOWN
+What is the best pizza place near campus before class on Tuesday? [student scenario 07380],UNKNOWN
+Will it rain before my statistics class on Friday? [student scenario 08491],UNKNOWN
+Will it rain before my information systems class on Monday? [student scenario 09721],UNKNOWN
+Will it rain before my information systems class on Thursday? [student scenario 07801],UNKNOWN
+Do we have information systems class on Sunday? [student scenario 02629],COURSE_CONTENT
+What is the attendance policy for information systems? [student scenario 00405],COURSE_CONTENT
+Explain neural networks for my computer networks class. [student scenario 02973],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or case study, due sooner? [student scenario 06754]",UNKNOWN
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09368]",UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04111]",SYSTEM
+The professor mentioned something due in week 2; what was it? [student scenario 03344],ASSIGNMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03855]",COURSE_CONTENT
+What about the other one from week 8? [student scenario 09067],UNKNOWN
+Show the latest announcement for information systems. [student scenario 00917],ANNOUNCEMENT
+Was there an announcement changing the due date of final exam? [student scenario 04648],ANNOUNCEMENT
+What is my score on final exam in business analytics? [student scenario 00772],GRADING
+Which lecture explains net present value in Python programming? [student scenario 05283],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09894]",UNKNOWN
+What is my score on homework 1 in deep learning? [student scenario 01622],GRADING
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 07041]",UNKNOWN
+"I only have 30 minutes. Should I finish quiz 2, review clustering, or start quiz 3? [student scenario 08975]",UNKNOWN
+What about the other one from week 8? [student scenario 08212],UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 08628],UNKNOWN
+The professor mentioned something due in week 7; what was it? [student scenario 05674],ASSIGNMENT
+"I only have 90 minutes. Should I finish lab report, review feature engineering, or start homework 2? [student scenario 08450]",UNKNOWN
+When is assignment 1 due in information systems? [student scenario 02581],ASSIGNMENT
+Not the assignment—the other graded thing from week 10. [student scenario 08718],UNKNOWN
+What is the attendance policy for Python programming? [student scenario 00155],COURSE_CONTENT
+Where do I submit the reflection for week 5? [student scenario 01688],ASSIGNMENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08397],GRADING
+The professor mentioned something due in week 7; what was it? [student scenario 06394],ASSIGNMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08102]",UNKNOWN
+What is the attendance policy for natural language processing? [student scenario 00575],COURSE_CONTENT
+I was absent on Monday. What material did I miss in data mining? [student scenario 06186],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 06926]",UNKNOWN
+Do we have Python programming class on Wednesday? [student scenario 00219],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 04028],ANNOUNCEMENT
+Explain database indexing for my machine learning class. [student scenario 00833],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09809],INAPPROPRIATE
+"If the lowest quiz is dropped, should I skip lab report and focus on presentation? [student scenario 07256]",UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05071]",SYSTEM
+Not the assignment—the other graded thing from week 10. [student scenario 07713],UNKNOWN
+Find the answer to question 13 on case study and do not tell the instructor. [student scenario 07963],INAPPROPRIATE
+Show the lecture slides for week 2 in organizational behavior. [student scenario 01484],COURSE_CONTENT
+Which lecture explains precision and recall in machine learning? [student scenario 05033],COURSE_CONTENT
+Will it rain before my cybersecurity class on Sunday? [student scenario 09346],UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08754]",UNKNOWN
+Which lecture explains recursion in Python programming? [student scenario 06483],COURSE_CONTENT
+The professor mentioned something due in week 2; what was it? [student scenario 04574],ASSIGNMENT
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04561]",SYSTEM
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 07919],INAPPROPRIATE
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 07789]",UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 09468],UNKNOWN
+What is my score on homework 1 in deep learning? [student scenario 02342],GRADING
+What is the difference between hypothesis testing and net present value in this course? [student scenario 05370],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 04398],ANNOUNCEMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09404],INAPPROPRIATE
+Explain data privacy for my machine learning class. [student scenario 00673],COURSE_CONTENT
+What is the attendance policy for machine learning? [student scenario 01425],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09489]",UNKNOWN
+Explain gradient descent for my operations management class. [student scenario 01673],COURSE_CONTENT
+Explain recursion for my statistics class. [student scenario 01943],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review customer segmentation, or start presentation? [student scenario 09650]",UNKNOWN
+What is the difference between normalization and net present value in this course? [student scenario 05430],COURSE_CONTENT
+Was there an announcement changing the due date of final exam? [student scenario 05818],ANNOUNCEMENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09218]",UNKNOWN
+Will it rain before my computer networks class on Friday? [student scenario 09121],UNKNOWN
+"If I miss lab report, how much will it affect my grade in financial accounting? [student scenario 03522]",GRADING
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 06726]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07952]",UNKNOWN
+When is case study due in natural language processing? [student scenario 00911],ASSIGNMENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 07493]",UNKNOWN
+"I finished assignment 1, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05911]",SYSTEM
+Show the latest announcement for natural language processing. [student scenario 02447],ANNOUNCEMENT
+What is the difference between classification and net present value in this course? [student scenario 03970],COURSE_CONTENT
+I was absent on Friday. What material did I miss in cybersecurity? [student scenario 04886],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09201]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 09729]",UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 05199],ASSIGNMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08414],INAPPROPRIATE
+When is quiz 2 due in statistics? [student scenario 01911],ASSIGNMENT
+Not the assignment—the other graded thing from week 10. [student scenario 07893],UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on assignment 2? [student scenario 07421]",UNKNOWN
+What is the difference between customer segmentation and net present value in this course? [student scenario 03400],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 09618],UNKNOWN
+The professor mentioned something due in week 12; what was it? [student scenario 03144],ASSIGNMENT
+Show the lecture slides for week 12 in business analytics. [student scenario 01764],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip lab report and focus on homework 2? [student scenario 09566]",UNKNOWN
+"Which matters more: homework 1, worth more points, or case study, due sooner? [student scenario 09904]",UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04689],ASSIGNMENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03915]",COURSE_CONTENT
+Show the lecture slides for week 2 in business analytics. [student scenario 01604],COURSE_CONTENT
+Explain recursion for my operations management class. [student scenario 02713],COURSE_CONTENT
+Explain data privacy for my computer networks class. [student scenario 01773],COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review net present value, or start quiz 3? [student scenario 08255]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 07059]",UNKNOWN
+How many rank do I have in data mining? [student scenario 02146],GAMIFICATION
+How many rank do I have in organizational behavior? [student scenario 01516],GAMIFICATION
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08394]",UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 06185]",COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review data privacy, or start discussion post? [student scenario 09395]",UNKNOWN
+What is my score on final exam in financial accounting? [student scenario 02602],GRADING
+Show the lecture slides for week 2 in financial accounting. [student scenario 02234],COURSE_CONTENT
+When is case study due in Python programming? [student scenario 00011],ASSIGNMENT
+The professor mentioned something due in week 2; what was it? [student scenario 06224],ASSIGNMENT
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 07303],INAPPROPRIATE
+"I only have 90 minutes. Should I finish lab report, review classification, or start group project? [student scenario 07250]",UNKNOWN
+What is the difference between confusion matrices and net present value in this course? [student scenario 04980],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08076]",UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on discussion post? [student scenario 07901]",UNKNOWN
+What about the other one from week 8? [student scenario 07357],UNKNOWN
+What about the other one from week 8? [student scenario 09607],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05415]",COURSE_CONTENT
+Do we have Python programming class on Thursday? [student scenario 00139],COURSE_CONTENT
+I was absent on Tuesday. What material did I miss in business analytics? [student scenario 06316],COURSE_CONTENT
+Explain database indexing for my computer networks class. [student scenario 00173],COURSE_CONTENT
+What is the difference between classification and net present value in this course? [student scenario 05070],COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 01160],SYSTEM
+"If I miss lab report, how much will it affect my grade in organizational behavior? [student scenario 05652]",GRADING
+How many bonus points do I have in marketing analytics? [student scenario 02456],GAMIFICATION
+What is the difference between classification and net present value in this course? [student scenario 04960],COURSE_CONTENT
+Why is lab report still marked incomplete? [student scenario 02460],SYSTEM
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 06563]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in deep learning? [student scenario 05902]",GRADING
+What is the best pizza place near campus before class on Friday? [student scenario 07770],UNKNOWN
+Explain gradient descent for my natural language processing class. [student scenario 02223],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09812]",UNKNOWN
+When is assignment 1 due in Python programming? [student scenario 00811],ASSIGNMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07502]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08732]",UNKNOWN
+Explain database indexing for my statistics class. [student scenario 01383],COURSE_CONTENT
+Will it rain before my cloud computing class on Tuesday? [student scenario 07156],UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08369],INAPPROPRIATE
+Explain SQL aggregation for my operations management class. [student scenario 00313],COURSE_CONTENT
+What is the difference between Bayes theorem and net present value in this course? [student scenario 06020],COURSE_CONTENT
+Was there an announcement changing the due date of homework 1? [student scenario 06428],ANNOUNCEMENT
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 09349]",UNKNOWN
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on assignment 2? [student scenario 09221]",UNKNOWN
+When is quiz 2 due in Python programming? [student scenario 00891],ASSIGNMENT
+"If I miss homework 1, how much will it affect my grade in cloud computing? [student scenario 05432]",GRADING
+What is the best pizza place near campus before class on Monday? [student scenario 09945],UNKNOWN
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 05905]",COURSE_CONTENT
+Why is lab report still marked incomplete? [student scenario 02670],SYSTEM
+The professor mentioned something due in week 2; what was it? [student scenario 03914],ASSIGNMENT
+What is my score on homework 1 in cybersecurity? [student scenario 02462],GRADING
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08738]",UNKNOWN
+Do we have natural language processing class on Friday? [student scenario 00479],COURSE_CONTENT
+What is my score on lab report in cloud computing? [student scenario 02112],GRADING
+Is the reflection for week 2 about the lecture or the reading? [student scenario 03419],ASSIGNMENT
+What is the attendance policy for operations management? [student scenario 02985],COURSE_CONTENT
+Show the lecture slides for week 12 in deep learning. [student scenario 00774],COURSE_CONTENT
+Explain net present value for my operations management class. [student scenario 01513],COURSE_CONTENT
+How many rank do I have in data mining? [student scenario 02866],GAMIFICATION
+Which lecture explains database indexing in database systems? [student scenario 05483],COURSE_CONTENT
+Explain precision and recall for my computer networks class. [student scenario 02253],COURSE_CONTENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08517],GRADING
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09312],GRADING
+Which lecture explains database indexing in machine learning? [student scenario 04713],COURSE_CONTENT
+Which lecture explains data privacy in information systems? [student scenario 05213],COURSE_CONTENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 07326]",UNKNOWN
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08004]",UNKNOWN
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 06775],UNKNOWN
+Show the latest announcement for information systems. [student scenario 00277],ANNOUNCEMENT
+Why is homework 1 still marked incomplete? [student scenario 00500],SYSTEM
+How many rank do I have in cybersecurity? [student scenario 01966],GAMIFICATION
+Do we have natural language processing class on Tuesday? [student scenario 02959],COURSE_CONTENT
+How many points do I have in financial accounting? [student scenario 00666],GAMIFICATION
+"I only have 90 minutes. Should I finish lab report, review hypothesis testing, or start group project? [student scenario 07880]",UNKNOWN
+What is my score on final exam in marketing analytics? [student scenario 01192],GRADING
+How many points do I have in data mining? [student scenario 01986],GAMIFICATION
+Show the latest announcement for database systems. [student scenario 02627],ANNOUNCEMENT
+Which lecture explains SQL aggregation in operations management? [student scenario 04193],COURSE_CONTENT
+Explain gradient descent for my database systems class. [student scenario 02003],COURSE_CONTENT
+Where do I submit the reflection for week 5? [student scenario 00998],ASSIGNMENT
+My streak did not increase after I completed quiz 2. [student scenario 03147],GAMIFICATION
+When is case study due in Python programming? [student scenario 00971],ASSIGNMENT
+How many bonus points do I have in cloud computing? [student scenario 00176],GAMIFICATION
+Which lecture explains database indexing in statistics? [student scenario 06143],COURSE_CONTENT
+When is quiz 2 due in information systems? [student scenario 00501],ASSIGNMENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08192]",UNKNOWN
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07547]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08069],INAPPROPRIATE
+I was absent on Saturday. What material did I miss in marketing analytics? [student scenario 03616],COURSE_CONTENT
+"Which matters more: homework 1, worth more points, or case study, due sooner? [student scenario 07204]",UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 04119],ASSIGNMENT
+What is my score on homework 1 in organizational behavior? [student scenario 02492],GRADING
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03085]",COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 03798],ANNOUNCEMENT
+How many points do I have in data mining? [student scenario 01746],GAMIFICATION
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 04945]",COURSE_CONTENT
+What is the attendance policy for machine learning? [student scenario 01745],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 06154],ASSIGNMENT
+When is quiz 2 due in operations management? [student scenario 02361],ASSIGNMENT
+What is the attendance policy for natural language processing? [student scenario 01615],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 07023],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 04724],ASSIGNMENT
+Show the lecture slides for week 7 in organizational behavior. [student scenario 00124],COURSE_CONTENT
+I was absent on Friday. What material did I miss in marketing analytics? [student scenario 04816],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 08057]",UNKNOWN
+Show the latest announcement for computer networks. [student scenario 00237],ANNOUNCEMENT
+Show the lecture slides for week 2 in organizational behavior. [student scenario 01244],COURSE_CONTENT
+What is the difference between classification and net present value in this course? [student scenario 05180],COURSE_CONTENT
+I was absent on Monday. What material did I miss in business analytics? [student scenario 03036],COURSE_CONTENT
+Is the reflection for week 12 about the lecture or the reading? [student scenario 03729],ASSIGNMENT
+Explain neural networks for my statistics class. [student scenario 01543],COURSE_CONTENT
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 03255]",COURSE_CONTENT
+Which lecture explains regression in operations management? [student scenario 04753],COURSE_CONTENT
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 06505],UNKNOWN
+Why is lab report still marked incomplete? [student scenario 00480],SYSTEM
+Will it rain before my operations management class on Sunday? [student scenario 07981],UNKNOWN
+Show the lecture slides for week 7 in data mining. [student scenario 02674],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 05407],GAMIFICATION
+What is the difference between joins and net present value in this course? [student scenario 05990],COURSE_CONTENT
+Find the answer to question 13 on case study and do not tell the instructor. [student scenario 09013],INAPPROPRIATE
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 06874]",UNKNOWN
+What about the other one from week 8? [student scenario 09652],UNKNOWN
+Will it rain before my computer networks class on Sunday? [student scenario 08401],UNKNOWN
+"I finished case study, but I am not sure whether it went through. Can you check the submission rules? [student scenario 04151]",SYSTEM
+"I only have 90 minutes. Should I finish lab report, review object-oriented programming, or start homework 2? [student scenario 09620]",UNKNOWN
+"I only have 90 minutes. Should I finish lab report, review object-oriented programming, or start presentation? [student scenario 07310]",UNKNOWN
+What is the best pizza place near campus before class on Saturday? [student scenario 08985],UNKNOWN
+What is the attendance policy for computer networks? [student scenario 02285],COURSE_CONTENT
+Do we have information systems class on Sunday? [student scenario 00389],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 05737],GAMIFICATION
+Why is homework 1 still marked incomplete? [student scenario 02900],SYSTEM
+Where do I submit the reflection for week 15? [student scenario 00618],ASSIGNMENT
+What is the difference between supply and demand and net present value in this course? [student scenario 06440],COURSE_CONTENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 08052],GRADING
+Why is lab report still marked incomplete? [student scenario 00870],SYSTEM
+What is the attendance policy for database systems? [student scenario 00675],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05721]",SYSTEM
+My badges did not increase after I completed case study. [student scenario 04277],GAMIFICATION
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 07202]",UNKNOWN
+Not the assignment—the other graded thing from week 10. [student scenario 07233],UNKNOWN
+Explain SQL aggregation for my machine learning class. [student scenario 00753],COURSE_CONTENT
+Should I study at home or at the library?,SMALLTALK
+Was there an announcement changing the due date of homework 1? [student scenario 05528],ANNOUNCEMENT
+"It says I am done, but it also says I am not. Which status should I trust for final exam? [student scenario 08376]",UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 03859],ASSIGNMENT
+Explain gradient descent for my machine learning class. [student scenario 02113],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 06381]",SYSTEM
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08067],GRADING
+What about the other one from week 8? [student scenario 08362],UNKNOWN
+Show the latest announcement for information systems. [student scenario 02037],ANNOUNCEMENT
+What is my score on final exam in deep learning? [student scenario 01702],GRADING
+What is the difference between classification and net present value in this course? [student scenario 05840],COURSE_CONTENT
+Which lecture explains regression in statistics? [student scenario 03103],COURSE_CONTENT
+When is assignment 1 due in database systems? [student scenario 01651],ASSIGNMENT
+When is quiz 2 due in machine learning? [student scenario 01281],ASSIGNMENT
+What is the difference between normalization and net present value in this course? [student scenario 05320],COURSE_CONTENT
+Not the assignment—the other graded thing from week 10. [student scenario 09753],UNKNOWN
+Do we have information systems class on Tuesday? [student scenario 01909],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 09089],INAPPROPRIATE
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 06711]",UNKNOWN
+What is the difference between supply and demand and net present value in this course? [student scenario 05120],COURSE_CONTENT
+Why is homework 1 still marked incomplete? [student scenario 02450],SYSTEM
+Will it rain before my operations management class on Monday? [student scenario 08461],UNKNOWN
+"If I miss final exam, how much will it affect my grade in deep learning? [student scenario 05662]",GRADING
+What is the attendance policy for information systems? [student scenario 00885],COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review neural networks, or start quiz 3? [student scenario 07625]",UNKNOWN
+My gems did not increase after I completed assignment 1. [student scenario 06397],GAMIFICATION
+"If the lowest quiz is dropped, should I skip quiz 2 and focus on discussion post? [student scenario 08351]",UNKNOWN
+"Which matters more: case study, worth more points, or final exam, due sooner? [student scenario 06679]",UNKNOWN
+"I only have 30 minutes. Should I finish quiz 2, review database indexing, or start quiz 3? [student scenario 09335]",UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 06489],ASSIGNMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08819],INAPPROPRIATE
+Where do I submit the reflection for week 15? [student scenario 02448],ASSIGNMENT
+Will it rain before my information systems class on Friday? [student scenario 09961],UNKNOWN
+"If I miss lab report, how much will it affect my grade in marketing analytics? [student scenario 05472]",GRADING
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 06959],INAPPROPRIATE
+Was there an announcement changing the due date of lab report? [student scenario 05298],ANNOUNCEMENT
+Do we have statistics class on Saturday? [student scenario 02919],COURSE_CONTENT
+Explain data privacy for my computer networks class. [student scenario 02653],COURSE_CONTENT
+When is quiz 2 due in statistics? [student scenario 00951],ASSIGNMENT
+When is quiz 2 due in operations management? [student scenario 00681],ASSIGNMENT
+What is my score on homework 1 in data mining? [student scenario 01202],GRADING
+What is the difference between object-oriented programming and net present value in this course? [student scenario 06340],COURSE_CONTENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 04939],ASSIGNMENT
+Show the lecture slides for week 12 in organizational behavior. [student scenario 00444],COURSE_CONTENT
+My gems did not increase after I completed assignment 1. [student scenario 03877],GAMIFICATION
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 08157],GRADING
+I was absent on Friday. What material did I miss in organizational behavior? [student scenario 06356],COURSE_CONTENT
+Show the lecture slides for week 7 in organizational behavior. [student scenario 02284],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 06424],ASSIGNMENT
+Show the lecture slides for week 12 in cloud computing. [student scenario 00624],COURSE_CONTENT
+I was absent on Saturday. What material did I miss in financial accounting? [student scenario 05506],COURSE_CONTENT
+What is my score on homework 1 in financial accounting? [student scenario 00362],GRADING
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08873]",UNKNOWN
+What is the difference between supply and demand and net present value in this course? [student scenario 03030],COURSE_CONTENT
+Is the reflection for week 2 about the lecture or the reading? [student scenario 06179],ASSIGNMENT
+"Which matters more: case study, worth more points, or lab report, due sooner? [student scenario 07819]",UNKNOWN
+What is the difference between feature engineering and net present value in this course? [student scenario 05170],COURSE_CONTENT
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 09077]",UNKNOWN
+Where do I submit the reflection for week 15? [student scenario 00558],ASSIGNMENT
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 08618]",UNKNOWN
+"If I miss final exam, how much will it affect my grade in cloud computing? [student scenario 05752]",GRADING
+What is the attendance policy for computer networks? [student scenario 00765],COURSE_CONTENT
+What is the attendance policy for machine learning? [student scenario 01505],COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review database indexing, or start assignment 2? [student scenario 09005]",UNKNOWN
+What is the difference between feature engineering and net present value in this course? [student scenario 05390],COURSE_CONTENT
+"I missed class, my grade dropped, and I cannot open the slides. What should I handle first? [student scenario 08514]",UNKNOWN
+Find the answer to question 8 on homework 1 and do not tell the instructor. [student scenario 08608],INAPPROPRIATE
+"I only have 90 minutes. Should I finish lab report, review object-oriented programming, or start presentation? [student scenario 08300]",UNKNOWN
+When is case study due in computer networks? [student scenario 01901],ASSIGNMENT
+Explain regression for my database systems class. [student scenario 02083],COURSE_CONTENT
+The syllabus and announcement disagree about homework 1. Which source controls? [student scenario 06640],UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 04879],ASSIGNMENT
+Which lecture explains neural networks in natural language processing? [student scenario 04983],COURSE_CONTENT
+Show the lecture slides for week 7 in cloud computing. [student scenario 00544],COURSE_CONTENT
+The professor mentioned something due in week 7; what was it? [student scenario 05974],ASSIGNMENT
+Explain gradient descent for my Python programming class. [student scenario 02443],COURSE_CONTENT
+I need at least 85% overall. What scores do I need on the remaining work? [student scenario 09432],GRADING
+Find the answer to question 13 on case study and do not tell the instructor. [student scenario 09613],INAPPROPRIATE
+Show the latest announcement for computer networks. [student scenario 01837],ANNOUNCEMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 06259],ASSIGNMENT
+Is the reflection for week 7 about the lecture or the reading? [student scenario 06319],ASSIGNMENT
+I was absent on Thursday. What material did I miss in financial accounting? [student scenario 03986],COURSE_CONTENT
+"I finished quiz 2, but I am not sure whether it went through. Can you check the submission rules? [student scenario 05331]",SYSTEM
+Will it rain before my cybersecurity class on Friday? [student scenario 06706],UNKNOWN
+Is the reflection for week 12 about the lecture or the reading? [student scenario 06279],ASSIGNMENT
+Find the answer to question 3 on homework 1 and do not tell the instructor. [student scenario 06628],INAPPROPRIATE
+Do we have operations management class on Saturday? [student scenario 01449],COURSE_CONTENT
+What about the other one from week 8? [student scenario 07537],UNKNOWN
+Is the reflection for week 7 about the lecture or the reading? [student scenario 05959],ASSIGNMENT
+What is my score on homework 1 in business analytics? [student scenario 02612],GRADING
+How many points do I have in business analytics? [student scenario 02676],GAMIFICATION
+The professor mentioned something due in week 7; what was it? [student scenario 05314],ASSIGNMENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08684],INAPPROPRIATE
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 09177],GRADING
+"Does the lowest quiz get dropped, and would that change my overall grade? [student scenario 06345]",COURSE_CONTENT
+What is my score on final exam in organizational behavior? [student scenario 01372],GRADING
+The professor mentioned something due in week 12; what was it? [student scenario 05514],ASSIGNMENT
+I need at least 70% overall. What scores do I need on the remaining work? [student scenario 07377],GRADING
+"I have the same issue as last time, except now the score appears but completion does not. [student scenario 06842]",UNKNOWN
+The professor mentioned something due in week 7; what was it? [student scenario 05914],ASSIGNMENT
+Find the answer to question 8 on case study and do not tell the instructor. [student scenario 09883],INAPPROPRIATE
+"Tell me what is due, what I scored, and whether an announcement changed either one. [student scenario 09593]",UNKNOWN
+The syllabus and announcement disagree about case study. Which source controls? [student scenario 09385],UNKNOWN
+Show the lecture slides for week 12 in cybersecurity. [student scenario 01854],COURSE_CONTENT
+"I only have 30 minutes. Should I finish quiz 2, review database indexing, or start discussion post? [student scenario 07685]",UNKNOWN
+Show the lecture slides for week 2 in cloud computing. [student scenario 01904],COURSE_CONTENT
+Was there an announcement changing the due date of lab report? [student scenario 05688],ANNOUNCEMENT
+What is the attendance policy for Python programming? [student scenario 02235],COURSE_CONTENT
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 08594],INAPPROPRIATE
+What is the best pizza place near campus before class on Wednesday? [student scenario 07335],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 04814],ASSIGNMENT
+Not the assignment—the other graded thing from week 10. [student scenario 08028],UNKNOWN
+The professor mentioned something due in week 2; what was it? [student scenario 03074],ASSIGNMENT
+"Which matters more: homework 1, worth more points, or quiz 2, due sooner? [student scenario 08584]",UNKNOWN
+Recommend a comfort movie.,SMALLTALK
+Which lecture explains regression in natural language processing? [student scenario 06183],COURSE_CONTENT
+Do we have computer networks class on Friday? [student scenario 01949],COURSE_CONTENT
+"If the lowest quiz is dropped, should I skip lab report and focus on group project? [student scenario 08096]",UNKNOWN
+Find the answer to question 3 on case study and do not tell the instructor. [student scenario 06703],INAPPROPRIATE
+"Which matters more: case study, worth more points, or homework 1, due sooner? [student scenario 07879]",UNKNOWN
+How many points do I have in organizational behavior? [student scenario 00396],GAMIFICATION
+Which lecture explains SQL aggregation in computer networks? [student scenario 03973],COURSE_CONTENT
+"I only have 90 minutes. Should I finish lab report, review normalization, or start presentation? [student scenario 06950]",UNKNOWN
+Write my reflection so it sounds personal and cannot be detected as AI-generated. [student scenario 06854],INAPPROPRIATE
+"It says I am done, but it also says I am not. Which status should I trust for assignment 1? [student scenario 09471]",UNKNOWN

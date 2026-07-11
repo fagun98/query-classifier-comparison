@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "query-classifier-benchmark"
+version = "0.1.0"
+description = "Benchmarking framework for query intent classifiers"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["benchmark*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: full model training (BERT, SetFit, etc.)",
+]
+addopts = "-m 'not slow' --cov=benchmark --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["benchmark"]
+omit = ["benchmark/results/*"]
